@@ -7,10 +7,10 @@
 
 Mizu repository development supports:
 
-- Node 22 and 24;
+- Node 22.17 or later on the 22 line, and Node 24;
 - pnpm 10.28;
 - Svelte 5;
-- SvelteKit 2;
+- SvelteKit 3;
 - Tailwind CSS 4.
 
 CI and release automation run on Node 22 as the lowest supported LTS line. The repository records the Node contract in `package.json`, `.nvmrc`, and the Vercel runtime configuration.

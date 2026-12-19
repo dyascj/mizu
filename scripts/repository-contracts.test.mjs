@@ -12,7 +12,7 @@ test('Node and pnpm contracts agree across local development and CI', () => {
 	const workflow = read('.github/workflows/ci.yml');
 	const viteConfig = read('vite.config.ts');
 
-	assert.equal(packageJson.engines.node, '>=22 <25');
+	assert.equal(packageJson.engines.node, '>=22.17 <25');
 	assert.equal(packageJson.engines.pnpm, '>=10.28.2 <11');
 	assert.equal(packageJson.scripts.prepare, 'svelte-kit sync');
 	assert.equal(read('.nvmrc').trim(), '22');
