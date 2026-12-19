@@ -58,23 +58,23 @@
   onInstall={(outcome) => analytics.track('install', { outcome })}
 />`;
 
-	const worker = `// src/service-worker.ts
-/// <reference types="@sveltejs/kit" />
-/// <reference no-default-lib="true"/>
-/// <reference lib="esnext" />
-/// <reference lib="webworker" />
-import { build, files, prerendered, version } from '$service-worker';
+	const worker = `// src/service-worker/index.ts
+// src/service-worker/tsconfig.json holds { "extends": "$app/tsconfig/service-worker" }
+import { self } from '$app/service-worker';
+import { version } from '$app/env';
+import { assets, immutable, prerendered } from '$app/manifest';
 
-const sw = self as unknown as ServiceWorkerGlobalScope;
 const CACHE = \`app-\${version}\`;
+// Manifest paths are relative to the base path, which is the worker's scope.
+const scoped = (path: string) => new URL(path, self.registration.scope).pathname;
 // Scripts, styles, static files, and prerendered pages make up the shell.
-const SHELL = [...build, ...files, ...prerendered];
+const SHELL = [...immutable, ...assets, ...prerendered].map(({ path }) => scoped(path));
 
-sw.addEventListener('install', (event) => {
+self.addEventListener('install', (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)));
 });
 
-sw.addEventListener('activate', (event) => {
+self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((keys) =>
       Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key)))
@@ -82,7 +82,7 @@ sw.addEventListener('activate', (event) => {
   );
 });
 
-sw.addEventListener('fetch', (event) => {
+self.addEventListener('fetch', (event) => {
   const { request } = event;
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
@@ -97,7 +97,7 @@ sw.addEventListener('fetch', (event) => {
   // Never cache model responses or personal data here.
   if (request.mode === 'navigate') {
     event.respondWith(
-      fetch(request).catch(async () => (await caches.match('/')) ?? Response.error())
+      fetch(request).catch(async () => (await caches.match(scoped(''))) ?? Response.error())
     );
   }
 });`;
@@ -143,9 +143,9 @@ sw.addEventListener('fetch', (event) => {
 
 	<h2 class="mt-12 mb-3 text-xl font-semibold">Navigation</h2>
 	<p class="text-muted-foreground mb-4 leading-relaxed">
-		<a href="/docs/components/tab-bar" class="text-foreground underline underline-offset-4"
-			>Tab Bar</a
-		>
+		<a href="/docs/components/tab-bar" class="text-foreground underline underline-offset-4">
+			Tab Bar
+		</a>
 		pins to the bottom with <code>fixed</code> and clears the home indicator on its own. Use the floating
 		variant for a lighter, content-first app and the docked variant for dense productivity tools. Reserve
 		bottom padding in the scrolling content so nothing hides behind the bar.
@@ -154,9 +154,9 @@ sw.addEventListener('fetch', (event) => {
 
 	<h2 class="mt-12 mb-3 text-xl font-semibold">Offer to install</h2>
 	<p class="text-muted-foreground mb-4 leading-relaxed">
-		<a href="/docs/components/install-prompt" class="text-foreground underline underline-offset-4"
-			>Install Prompt</a
-		>
+		<a href="/docs/components/install-prompt" class="text-foreground underline underline-offset-4">
+			Install Prompt
+		</a>
 		appears only when the browser can install the app, shows Add to Home Screen steps on iOS, and stays
 		hidden once installed. Ask after someone has found value, not on the first visit, and pass a
 		<code>storageKey</code> so a dismissal is remembered. Import the component in your root layout, even
@@ -167,13 +167,13 @@ sw.addEventListener('fetch', (event) => {
 
 	<h2 class="mt-12 mb-3 text-xl font-semibold">Work offline</h2>
 	<p class="text-muted-foreground mb-4 leading-relaxed">
-		<a href="/docs/components/network-status" class="text-foreground underline underline-offset-4"
-			>Network Status</a
-		>
+		<a href="/docs/components/network-status" class="text-foreground underline underline-offset-4">
+			Network Status
+		</a>
 		tells people when they lose their connection and when it returns. Pair it with a service worker that
 		caches the app shell and prerendered pages, and falls back to the start page for anything else. SvelteKit
 		registers
-		<code>src/service-worker.ts</code> automatically.
+		<code>src/service-worker/index.ts</code> automatically.
 	</p>
 	<CodeBlock code={worker} />
 

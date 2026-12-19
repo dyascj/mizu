@@ -12,6 +12,9 @@ export default defineConfig({
 				runes: ({ filename }) =>
 					filename.split(/[/\\]/).includes('node_modules') ? undefined : true
 			},
+			// SvelteKit 3 dropped the built-in $lib alias. Registry source ships $lib
+			// imports to consumers, so the site keeps the same alias.
+			alias: { $lib: 'src/lib' },
 			adapter: adapter({ runtime: 'nodejs22.x' })
 		})
 	]
