@@ -70,7 +70,7 @@
 		"new:component": "node scripts/new-component.mjs"
 	},
 	"devDependencies": {
-		"@axe-core/playwright": "^4.14.1",
+		"@axe-core/playwright": "~4.13.0",
 		"@eslint/js": "^10.0.1",
 		"@playwright/test": "^1.66.1",
 		"@sveltejs/adapter-vercel": "^7.0.5",

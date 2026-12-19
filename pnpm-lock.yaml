@@ -48,8 +48,8 @@ importers:
         version: 1.0.0-next.7(svelte@5.62.0(@typescript-eslint/types@8.76.0))
     devDependencies:
       '@axe-core/playwright':
-        specifier: ^4.14.1
-        version: 4.14.1(playwright-core@1.66.1)
+        specifier: ~4.13.0
+        version: 4.13.0(playwright-core@1.66.1)
       '@eslint/js':
         specifier: ^10.0.1
         version: 10.0.1(eslint@10.17.0(jiti@2.7.0))
@@ -136,9 +136,8 @@ packages:
     resolution: {integrity: sha512-dbg7BHGMB3Lvv1LGKclZqA3tM0jaNMfq6XI6kioELBm2F/lkFKNPkz9Kh1r+EkXFrnjOOUBvqcZrkKUp5lYskg==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
 
-  '@axe-core/playwright@4.14.1':
-    resolution: {integrity: sha512-cSN1ijrWLnlOof22sPN4RtWGSoPpt7GzOVyOKomyhnPsy1fPNoRdBiJAUziuCRs8KoK50kKufiMUFt7itAuwOg==}
-    engines: {node: '>=22.12.0'}
+  '@axe-core/playwright@4.13.0':
+    resolution: {integrity: sha512-6YLx+kxXu5GJceG4ozFg+33a2EMTdjYwWGloJ3sb9Kta5pp+ZNS53uxGVog5JetIY8s++P5UrtX+cri+u0VAVg==}
     peerDependencies:
       playwright-core: '>= 1.0.0'
 
@@ -943,8 +942,8 @@ packages:
   async-sema@3.1.1:
     resolution: {integrity: sha512-tLRNUXati5MFePdAk8dw7Qt7DpxPB60ofAgn8WRhW6a2rcimZnYBP9oxHiv0OHy+Wz7kPMG+t4LGdt31+4EmGg==}
 
-  axe-core@4.14.1:
-    resolution: {integrity: sha512-FHfa+lmNjQZfJz1q8wKqIDwC6DExcHt/pkjNQb09a3NPjCKg2rhu5qb2S4r76ASyFNNtuFooJpZe37OgudVGtQ==}
+  axe-core@4.13.0:
+    resolution: {integrity: sha512-UzGt8zg7Ny8djbYMhxl2zuEevVa7r2gJjYY5Lwr1xM7+XU2nd6CkIWFTVcCIbAP63vSz71NaVyyuSk9lHKcy0A==}
     engines: {node: '>=4'}
 
   axobject-query@4.1.0:
@@ -2031,9 +2030,9 @@ snapshots:
       is-potential-custom-element-name: 1.0.1
       lru-cache: 11.6.3
 
-  '@axe-core/playwright@4.14.1(playwright-core@1.66.1)':
+  '@axe-core/playwright@4.13.0(playwright-core@1.66.1)':
     dependencies:
-      axe-core: 4.14.1
+      axe-core: 4.13.0
       playwright-core: 1.66.1
 
   '@babel/code-frame@7.29.20':
@@ -2697,7 +2696,7 @@ snapshots:
 
   async-sema@3.1.1: {}
 
-  axe-core@4.14.1: {}
+  axe-core@4.13.0: {}
 
   axobject-query@4.1.0: {}
 
