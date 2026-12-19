@@ -5,8 +5,8 @@
   "title": "Menubar",
   "description": "A desktop-style bar of dropdown menus.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0",
-    "bits-ui@^2.19.3"
+    "@lucide/svelte@^1.94.0",
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/utils.json"
@@ -70,7 +70,7 @@
     {
       "type": "registry:file",
       "target": "menubar/menubar.svelte",
-      "content": "<script lang=\"ts\" module>\n\timport { getContext, setContext } from 'svelte';\n\n\tconst DIR = Symbol('menubar-dir');\n\n\t/** The menubar's reading direction, for parts that place themselves by it. */\n\texport function getMenubarDir() {\n\t\treturn getContext<{ readonly current: 'ltr' | 'rtl' } | undefined>(DIR);\n\t}\n</script>\n\n<script lang=\"ts\">\n\timport { Menubar as MenubarPrimitive } from 'bits-ui';\n\timport { cn } from '$lib/utils.js';\n\n\tlet {\n\t\tref = $bindable(null),\n\t\tvalue = $bindable(''),\n\t\tdir,\n\t\tclass: className,\n\t\t...restProps\n\t}: MenubarPrimitive.RootProps = $props();\n\n\t// bits-ui assumes left to right unless told, and stamps that on the menus it\n\t// portals out, so the bar reads the direction it sits in.\n\tlet inherited = $state<'ltr' | 'rtl'>('ltr');\n\t$effect(() => {\n\t\tif (ref) inherited = getComputedStyle(ref).direction === 'rtl' ? 'rtl' : 'ltr';\n\t});\n\tconst resolved = $derived(dir ?? inherited);\n\tsetContext(DIR, {\n\t\tget current() {\n\t\t\treturn resolved;\n\t\t}\n\t});\n</script>\n\n<MenubarPrimitive.Root\n\tbind:ref\n\tbind:value\n\tdir={resolved}\n\tclass={cn('bg-card flex h-10 items-center gap-1 rounded-full p-1 shadow-xs', className)}\n\t{...restProps}\n/>\n"
+      "content": "<script lang=\"ts\" module>\n\timport { getContext, setContext } from 'svelte';\n\n\tconst DIR = Symbol('menubar-dir');\n\n\t/** The menubar's reading direction, for parts that place themselves by it. */\n\texport function getMenubarDir() {\n\t\treturn getContext<{ readonly current: 'ltr' | 'rtl' } | undefined>(DIR);\n\t}\n</script>\n\n<script lang=\"ts\">\n\timport { Menubar as MenubarPrimitive } from 'bits-ui';\n\timport { cn } from '$lib/utils.js';\n\n\tlet {\n\t\tref = $bindable(null),\n\t\tvalue = $bindable(''),\n\t\tdir,\n\t\tclass: className,\n\t\t...restProps\n\t}: MenubarPrimitive.RootProps = $props();\n\n\t// bits-ui assumes left to right unless told, and stamps that on the bar and\n\t// the menus it portals out, so the bar reads the direction its parent sits in.\n\tlet inherited = $state<'ltr' | 'rtl'>('ltr');\n\t$effect(() => {\n\t\tconst parent = ref?.parentElement;\n\t\tif (parent) inherited = getComputedStyle(parent).direction === 'rtl' ? 'rtl' : 'ltr';\n\t});\n\tconst resolved = $derived(dir ?? inherited);\n\tsetContext(DIR, {\n\t\tget current() {\n\t\t\treturn resolved;\n\t\t}\n\t});\n</script>\n\n<MenubarPrimitive.Root\n\tbind:ref\n\tbind:value\n\tdir={resolved}\n\tclass={cn('bg-card flex h-10 items-center gap-1 rounded-full p-1 shadow-xs', className)}\n\t{...restProps}\n/>\n"
     }
   ]
 }

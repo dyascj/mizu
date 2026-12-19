@@ -5,7 +5,7 @@
   "title": "Number Input",
   "description": "Rolls each digit the way the count moves, and speeds up the longer you hold.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",

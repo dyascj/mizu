@@ -5,7 +5,7 @@
   "title": "Checkbox",
   "description": "A compact checkbox whose check draws itself in, with Shift-click range selection in a group.",
   "dependencies": [
-    "bits-ui@^2.19.3"
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",

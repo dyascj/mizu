@@ -5,7 +5,7 @@
   "title": "Upload Button",
   "description": "Shrinks into a progress ring while a file uploads, then checks off.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/motion.json",

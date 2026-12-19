@@ -5,8 +5,8 @@
   "title": "Combobox",
   "description": "A searchable select in a clean popover.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0",
-    "bits-ui@^2.19.3"
+    "@lucide/svelte@^1.94.0",
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/motion.json",

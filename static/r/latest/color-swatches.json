@@ -5,7 +5,7 @@
   "title": "Color Swatches",
   "description": "A ring glides to the color you pick while the choice floods the preview.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/motion.json",

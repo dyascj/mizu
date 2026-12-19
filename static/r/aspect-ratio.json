@@ -5,7 +5,7 @@
   "title": "Aspect Ratio",
   "description": "Hold content to a fixed ratio.",
   "dependencies": [
-    "bits-ui@^2.19.3"
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [],
   "files": [

@@ -5,7 +5,7 @@
   "title": "Shortcut Sheet",
   "description": "Press ? to see every shortcut, then press one to watch it light up.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/dialog.json",

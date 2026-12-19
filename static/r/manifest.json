@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
   "name": "mizu",
-  "version": "0.6.0",
+  "version": "0.6.1",
   "channel": "compatibility",
   "registryBase": "https://mizu-ui.com/r",
-  "generationCommit": "dbe5719669bda433b1d85a2d7a0a899f57744fb2",
-  "generatedFrom": "https://github.com/dyascj/mizu/commit/dbe5719669bda433b1d85a2d7a0a899f57744fb2",
+  "generationCommit": "f3f152ee41fff966e537a7f80ba5b9cd8ffc4b9b",
+  "generatedFrom": "https://github.com/dyascj/mizu/commit/f3f152ee41fff966e537a7f80ba5b9cd8ffc4b9b",
   "files": [
     {
       "path": "button.json",
@@ -35,27 +35,27 @@
     {
       "path": "checkbox.json",
       "bytes": 11937,
-      "integrity": "sha256-JOS84wG6LnYEaABmooDUQmggAISfaevtbZ+Hot5lA2E="
+      "integrity": "sha256-FC3bSwaUW4cmFaaHW7/qXauprjbxAbzHMXcJvhCeH18="
     },
     {
       "path": "radio-group.json",
       "bytes": 8677,
-      "integrity": "sha256-DQCLEluv9F07tUHPMDKi84R1GL5M63/7UYTWXzn8Jdw="
+      "integrity": "sha256-oRKDTtIAEoTL6yJK80fzGe3I8FhlUccu+Yljn6ZQwFY="
     },
     {
       "path": "switch.json",
       "bytes": 12680,
-      "integrity": "sha256-SJ67mQN90pF2idM3Z3n6okb/dtSnZuzyPRI3nfcAS6o="
+      "integrity": "sha256-dtxPlMLBN7jYsZvo4ohGDY41JMVA3cw3hbOhqwsgE7E="
     },
     {
       "path": "slider.json",
       "bytes": 17324,
-      "integrity": "sha256-L2EJv/LYr/0wMWmCHsceFKbk/Sbrmmyarja+hBO/gXA="
+      "integrity": "sha256-Ve/BKQbi8c8u/GLZjN0GybyxH9arnX0OeAa9GcSSu7Q="
     },
     {
       "path": "select.json",
       "bytes": 20811,
-      "integrity": "sha256-IER5ewLtm4wh28+JYme+zKWWRX0pY/BnXgxwKUyh5Vs="
+      "integrity": "sha256-Q9c9zNPkqhKfVOxiYWFW1RPq3bUdULtbNkNQGsB/1io="
     },
     {
       "path": "card.json",
@@ -75,37 +75,37 @@
     {
       "path": "avatar.json",
       "bytes": 9216,
-      "integrity": "sha256-hy2Uj8QtskCYls59NGMvpeEZ0EE7AO6KBXlmGEns824="
+      "integrity": "sha256-6BD1/GNVYCiCxq3VcB29GO+mJhb3vxM9Yav8Snx8VAA="
     },
     {
       "path": "dialog.json",
       "bytes": 9101,
-      "integrity": "sha256-ENfPBw2poE386n1IZAQwPfmFcc1tpHRd6EKtn5P/KOA="
+      "integrity": "sha256-SQXd/rJwwrRBHKeKin+voDz2KyyXMEpDrT5/5y9Nvqo="
     },
     {
       "path": "popover.json",
       "bytes": 4408,
-      "integrity": "sha256-H5K717qvFUAhQhAHn+89qHOr8VMpl42qxrxRQsQoO0E="
+      "integrity": "sha256-2whrInUyje09iqfT8cur8RiXuPj0mhUKt9/mN6Iypw8="
     },
     {
       "path": "tooltip.json",
       "bytes": 19188,
-      "integrity": "sha256-N4D0DbNZpMHjz46GO+wc+ONDnpOVuU3qk2dSievw7Mg="
+      "integrity": "sha256-+ZYEy8b2DzhaeJCNzRReBLt/Z+mZOcjdPXQVMj0javo="
     },
     {
       "path": "tabs.json",
       "bytes": 25997,
-      "integrity": "sha256-TXDaCpOlWeBp6XrunLLr/5Yt0nOeBk7x3keVRAl9YT0="
+      "integrity": "sha256-opJvW6IXMEnAidnAdQb9Bt+v7SvXH8KpnqRGg+cVPnI="
     },
     {
       "path": "accordion.json",
       "bytes": 6756,
-      "integrity": "sha256-TFgyj9xk/RTMzL4o2xbq9ajAmv3BPLIYtaIA3I0TbAo="
+      "integrity": "sha256-uTw14F8/NFrpraj7scnZiY3Jf5Qrnx/BkQ1oihXhf40="
     },
     {
       "path": "progress.json",
       "bytes": 1427,
-      "integrity": "sha256-ysSKFgKxxwrGqEiQ4GzrSO/UqTIITcFSgz9/4JsBrCY="
+      "integrity": "sha256-CEAJFUFvpzJoyDXzVOLHgpuICQvQsbwiNrE6sqjLl20="
     },
     {
       "path": "skeleton.json",
@@ -119,33 +119,33 @@
     },
     {
       "path": "circular-gauge.json",
-      "bytes": 15335,
-      "integrity": "sha256-0oH/yuHxEUNQ47LIIJLz8Zy5IwIfKv9buZRjR4prZdU="
+      "bytes": 15361,
+      "integrity": "sha256-r6e2IjJ9eEBSiM0Lpp/kx3r+/uLP6fAXuUV6snNOCR8="
     },
     {
       "path": "alert-dialog.json",
       "bytes": 8883,
-      "integrity": "sha256-g1w0J3SiGy7AD7JxgOCUM1/fOG4BLEZhulGdYDCPH7Q="
+      "integrity": "sha256-iJ7wgKH087fU49o9UaatAf5tymxxsv2BBL9DC/cKO7I="
     },
     {
       "path": "sheet.json",
       "bytes": 8740,
-      "integrity": "sha256-R4pnIB0G/iU9uiGa+RrJHVpVk62j1smGVthf0QZt0ns="
+      "integrity": "sha256-21U3SENzWV0Z6FQsJXsqdQntuDKlAZuG483giB+fN/I="
     },
     {
       "path": "drawer.json",
       "bytes": 14783,
-      "integrity": "sha256-7EhsN66xZFKFj9leAcXbZFVW2Wj8OanZESMoiWfnAtU="
+      "integrity": "sha256-apj3JHMXQ2dlJMnEApY8aQTY8I3hX9K7ZZi5GaTCeZ4="
     },
     {
       "path": "hover-card.json",
       "bytes": 16231,
-      "integrity": "sha256-Ic8b2gSczC2ef067OJP9aoE+DpCsJMv9DnCpYv7aHSI="
+      "integrity": "sha256-liC9vkMJkdcuK4+FalPpZY7cycccAlF3y2lD+EG2+2s="
     },
     {
       "path": "confirm-popover.json",
       "bytes": 9915,
-      "integrity": "sha256-xeUwnYMaWFAqcDs594tsu0zFhQMWr5JvCdUqPJvejPg="
+      "integrity": "sha256-z/nVDs3nMwIPU+2Ofz8tiBX4MLkEBMsfg0BD+/TyL+k="
     },
     {
       "path": "selection-toolbar.json",
@@ -154,58 +154,58 @@
     },
     {
       "path": "link-preview.json",
-      "bytes": 12552,
-      "integrity": "sha256-3hWIJ73YemzWb6exK1fPMeWHGysDdwuPgzOxX6OPvZs="
+      "bytes": 12564,
+      "integrity": "sha256-/6FdwdGTI08nFn8oWbDcdxW68+AuySIjrfDjCK4LHsA="
     },
     {
       "path": "shortcut-sheet.json",
       "bytes": 11871,
-      "integrity": "sha256-EX60AMfwds5RVJbb7Zjkzc0So7hKHTEiOSFfQBoGrqo="
+      "integrity": "sha256-uqYoBZ6+jZSCpuyGWDyi/DyKMe/TbUVW0AcGAjHdxAk="
     },
     {
       "path": "dropdown-menu.json",
       "bytes": 14416,
-      "integrity": "sha256-i/0IhD8htf+qbRHJNws4gSDDjL9QQqzU34OnVoajelw="
+      "integrity": "sha256-m5p/P4/4oaU6B6AI0jUC3uGB1xya4FU2A42gSmGbmLs="
     },
     {
       "path": "context-menu.json",
       "bytes": 16788,
-      "integrity": "sha256-MytodboeexrJZZpsNuXdL6c8WVipGWEXrHoxENQ8Dp4="
+      "integrity": "sha256-qgKa7CWNV6BSmubhFWxpPOGw3c5Ihd9xt9wOPI0BhoI="
     },
     {
       "path": "menubar.json",
-      "bytes": 13135,
-      "integrity": "sha256-7Me6sheh7BOKVmuFBjisuR3AQyFmlKWfvEcGwixikoM="
+      "bytes": 13201,
+      "integrity": "sha256-nU9U29/Emc37mo4xb72hNwRVPv14NXi0+qrCpKXmlgU="
     },
     {
       "path": "navigation-menu.json",
       "bytes": 15412,
-      "integrity": "sha256-4UF37qcVjtlPXNP68oYivTFjy8zKHK6c76d5hVpB8Yk="
+      "integrity": "sha256-Yx1WFxA9PV1t6p5jrrUSIIjWFQ0UmkSFiGmrSTFWa+Y="
     },
     {
       "path": "command.json",
-      "bytes": 18161,
-      "integrity": "sha256-uQS6KHhz2JhphOK7te/8t255PlNKzjIGO7AuLro1Wg0="
+      "bytes": 18163,
+      "integrity": "sha256-pKKefxkRfqp/1gi8SNg4nhJmz+fQLgrtWUZMoWFsId4="
     },
     {
       "path": "combobox.json",
       "bytes": 21515,
-      "integrity": "sha256-rBA42Tf51lfsLkMMQ4J8IOi4RjtuPcfdvkFE2DJUgXE="
+      "integrity": "sha256-gLSURldM5/NjlwLQMqDzoO7NJm+K59EQimpf042F1tU="
     },
     {
       "path": "toggle.json",
       "bytes": 2757,
-      "integrity": "sha256-0608kRlzVQvxzD3n7Lpc6+AZOZKjirEoSMBAjpPT2/8="
+      "integrity": "sha256-cZgPaqkrmV4LjvYStKPHCN/4WOMtYJTy9NqvINEdiLQ="
     },
     {
       "path": "toggle-group.json",
       "bytes": 2865,
-      "integrity": "sha256-Dp4hxaTR5VvWbvIjbweGbd7nE6mwW28D2tXkIkpfBfc="
+      "integrity": "sha256-T/zsh65WF6XFCynTSns0cfbxCcKpm5Qkm2E7M7/xc1k="
     },
     {
       "path": "input-otp.json",
       "bytes": 11137,
-      "integrity": "sha256-0M7HAA2YxDJ8zPl6UEQzXQx+OJBETy+tsxMn8H8cu5Q="
+      "integrity": "sha256-bnGhQDaUMGHSiQG+fSxklhh41F0S8F/Zk939NRVLbg0="
     },
     {
       "path": "input-group.json",
@@ -220,32 +220,32 @@
     {
       "path": "native-select.json",
       "bytes": 1763,
-      "integrity": "sha256-Ew7BrSwclkd6a/uhwlkhSRlEMnOIv/kbYziFYIEKApc="
+      "integrity": "sha256-4y0KwFdf1d3oxGCrO0bUcSbai7gnXzrB7UOUYN6dChc="
     },
     {
       "path": "collapsible.json",
       "bytes": 2119,
-      "integrity": "sha256-yAEwA0qHNfxF/3D7KGMX5uyO0HzZSCtMUoHDVS9yWzU="
+      "integrity": "sha256-xv5yf39WJN1pAKjBgPbYdBmI/mFihdTbKE7e1xejwrU="
     },
     {
       "path": "breadcrumb.json",
       "bytes": 14265,
-      "integrity": "sha256-U0VoNPs5G+/JFUcrYUAfLlOw67vIwbNqUmMEdkBN+PU="
+      "integrity": "sha256-6kz2lzC7DV2KeT330aIXHkFE8OcgQ1q8BCBHzh6vdoM="
     },
     {
       "path": "pagination.json",
       "bytes": 19203,
-      "integrity": "sha256-eIkgc6GinG/gkjXSgF6h9s5eav2hcyPcyxxyeS4jbYA="
+      "integrity": "sha256-gjv4il09+bDW6aeN957LF3NtkJ8yKTQBUbqwGoGigTM="
     },
     {
       "path": "scroll-area.json",
       "bytes": 3812,
-      "integrity": "sha256-7TUfmGasfHr1uQ2plOL0Fh8PsAx3ZNiPFsc/HRcy7Yg="
+      "integrity": "sha256-aGUGGnMOBB+g53ZjgcEtVrD1gnWjGYt369m158P4ZHI="
     },
     {
       "path": "aspect-ratio.json",
       "bytes": 935,
-      "integrity": "sha256-UuAXJqnLoLX7OYKtZ2tNMXmtKNHpfjOwmeaJgJ3oy/I="
+      "integrity": "sha256-erojQRHbz/eZp1DW5vZZdn+YaZ6Xj5//kqyDx7OdQjk="
     },
     {
       "path": "table.json",
@@ -274,23 +274,23 @@
     },
     {
       "path": "toast.json",
-      "bytes": 38912,
-      "integrity": "sha256-yVZZFpk47r8ZHxIckH5gNc2ca9mQcRuHF2l8K0C1nnU="
+      "bytes": 38928,
+      "integrity": "sha256-yg+QyA30eOYiCN1RLMa7u1bJ0JQUzlJPWMRh20Jnx9c="
     },
     {
       "path": "meter.json",
-      "bytes": 22054,
-      "integrity": "sha256-Mmm5oI89ePVijVHGbtcRlfwYHWf0zWtUg/LPm6JYXic="
+      "bytes": 22070,
+      "integrity": "sha256-qtkmmD84+TnoRYGvmPbQGSAjZbfM+6nzIzhnR1CeBI8="
     },
     {
       "path": "banner.json",
       "bytes": 9466,
-      "integrity": "sha256-A4BB8IRaueMFaEme2QlSmkg1X6dYith7CPNAP5+sV6w="
+      "integrity": "sha256-xcKB7edozLsgwFXEvCUh2lRV6ncqL96quzd9Dp5xbk8="
     },
     {
       "path": "checklist.json",
-      "bytes": 18463,
-      "integrity": "sha256-3Lsfu3ZbvMiRx9qe+9aRQp2obdaYw74uay27eqwSNKA="
+      "bytes": 18485,
+      "integrity": "sha256-ZLdyAdNPtn1QniRWCNZ5c3sZK/jRM2hW29B0+eCzZY8="
     },
     {
       "path": "save-status.json",
@@ -300,82 +300,82 @@
     {
       "path": "live-indicator.json",
       "bytes": 8651,
-      "integrity": "sha256-TbZr7rI+XyRAo6A+OgkMTwrX8t1qtvx5/dI4buyp4Wg="
+      "integrity": "sha256-e/k3H20A3RI8H6Q8H1gLwvLq5FqP9WOUZeqXLubKPKo="
     },
     {
       "path": "calendar.json",
       "bytes": 33196,
-      "integrity": "sha256-duqFExrKUzk5xkegU4mI1gktZYOyDqUyi/BtS5O+/Kc="
+      "integrity": "sha256-hSKJ8J/mYZLJR0cv/84zN8hYTl08sF5+QeHxq80s6uU="
     },
     {
       "path": "range-calendar.json",
       "bytes": 28489,
-      "integrity": "sha256-NG3X7ItKvZiGCYCpvvy+BF4FDEICM73KuL7qIjB8al0="
+      "integrity": "sha256-VG5du/6muQ6BGCNZIcVknGciq8s7dslK9aPb9GH43iA="
     },
     {
       "path": "date-picker.json",
       "bytes": 15815,
-      "integrity": "sha256-Tnvuv/RqTJEpjsGCAChrJsNT7g85t0NuGptnlcNBXp0="
+      "integrity": "sha256-VNbvPPrgvH0A5XEya8eT8bS9Sl7x3JhWVbkfhw1VEFY="
     },
     {
       "path": "rating.json",
       "bytes": 9963,
-      "integrity": "sha256-FM2xPWIK1OU7fOQqZ9YxDZ8hNEACJpLsRLoLn956Lug="
+      "integrity": "sha256-oVZ6mkqGO945SLm/T7ft++KgtBY9pnZI1s3Nl86aeQI="
     },
     {
       "path": "tags-input.json",
-      "bytes": 14405,
-      "integrity": "sha256-/htv/NOGW+5RHJ/NM398Ry5g1QsPGQC3GAi+yF/nNkU="
+      "bytes": 14427,
+      "integrity": "sha256-bM6BCDuORfjIbLtwg7CIuo682fGto2nOQIsP+l6nono="
     },
     {
       "path": "carousel.json",
       "bytes": 21217,
-      "integrity": "sha256-gAYYIn0qOcnEmpoCSKJsOniABgOZILz6XYGBcGSxAfM="
+      "integrity": "sha256-bfp2INl67xQxDcRY7x0pFXVsqMhbTqb1f6OKZSnEIv0="
     },
     {
       "path": "resizable.json",
       "bytes": 3672,
-      "integrity": "sha256-o0DmXGou8/8syPq1rlmwZFBVSWktArFIpHror11CKvM="
+      "integrity": "sha256-w0PLrb5T0qaa07+orkFX8Ka1sFCeWFq8Auu4jT57vz0="
     },
     {
       "path": "data-table.json",
       "bytes": 18118,
-      "integrity": "sha256-67ZYcP+k4n78FlekSZlFT3RwMs//lzje13QTanpLV58="
+      "integrity": "sha256-N5oudoDyaOu66Z9bxzuBVtDLfh88p0uQvs2F3PDvJdI="
     },
     {
       "path": "timeline.json",
       "bytes": 8562,
-      "integrity": "sha256-OJKlKOKWTRYPV3Q0TBwWK8BQ5j4T6AYs9IDmURdRkfU="
+      "integrity": "sha256-hx57rjeOVWTTN4KvALfX588QupANvJxKg7kuvT6c7aI="
     },
     {
       "path": "swipe-deck.json",
       "bytes": 17889,
-      "integrity": "sha256-Et/KfGWNasTqp65PP/feHsXX/JNGA8rnFJjs9VxzhHk="
+      "integrity": "sha256-/0ugtDo1nIy2Bma2poMdTj7UztKoJ4u/CJl6W8fNehk="
     },
     {
       "path": "expanding-card.json",
       "bytes": 16789,
-      "integrity": "sha256-UCYrHjRhadrR/GNGPy3w0t8BuS6QoxexPV8UzMf85As="
+      "integrity": "sha256-j3UnmVlR78TQoDkcMlUPC48S/PELwBupLEtJD+mcIjM="
     },
     {
       "path": "sortable.json",
       "bytes": 21034,
-      "integrity": "sha256-FgpUQ0b8rBzo1lPHRhmKyBpnfad5g1savHGVlf0/SxY="
+      "integrity": "sha256-dxwjBieLkX5VLEXKz4/XOu1TjLqFM0An/3gBlQ5kG6A="
     },
     {
       "path": "kanban.json",
-      "bytes": 24394,
-      "integrity": "sha256-Btg/RYbkD9XkBkpaFD1Vww71+XK2vDxI0uJxH8WerJE="
+      "bytes": 24458,
+      "integrity": "sha256-6ojdLSH9KXqu8f03qvwgvEmVVfemZC2PrZ0lcSw7HeY="
     },
     {
       "path": "drag-select.json",
-      "bytes": 15731,
-      "integrity": "sha256-WO5VHGWfWKLXPpwiGvNHskgM+ys3+HUWE/KPJBd0knU="
+      "bytes": 15763,
+      "integrity": "sha256-+IluIjjwFU8NOKuOwyiPwW5WgaZ/Rhv2Udozp8Kzcx0="
     },
     {
       "path": "compare-slider.json",
-      "bytes": 11862,
-      "integrity": "sha256-Yc9MKs/x6s0zABLIlPiTUIaPjTTo4dEnWSKhl9QYCc0="
+      "bytes": 11890,
+      "integrity": "sha256-+Xj+tNdFdxTsWmQCfXG5fWvgCakUtpfokRYNUY1pAn0="
     },
     {
       "path": "code-block.json",
@@ -395,17 +395,17 @@
     {
       "path": "sidebar.json",
       "bytes": 42453,
-      "integrity": "sha256-XYR0RfQYQIRx74EeBQuZkQ0JPgp02Kaez2sMEml1lG0="
+      "integrity": "sha256-F+Ox7n9HHdLPuMlQOkR6NJGIm0wQs7GsS5mhVgsUQgI="
     },
     {
       "path": "stepper.json",
       "bytes": 13550,
-      "integrity": "sha256-ekoTA27sPUNCA+LA/jKPBlKtZYiAGh3Uj+dqAmsBn14="
+      "integrity": "sha256-FKPOrIdhxlimV0t94ytq7J3gaRZeQAhncgy/ecb5CIw="
     },
     {
       "path": "tree.json",
       "bytes": 16862,
-      "integrity": "sha256-ILHI5owXH6iwPHLMJ0mwWAaYiJjVZ1pWIe4DRC2Z7gY="
+      "integrity": "sha256-sssZqC0ks2MMVcEbdGombhOPvGdPQ+Aufj3eUTuWsgI="
     },
     {
       "path": "dock.json",
@@ -425,7 +425,7 @@
     {
       "path": "back-to-top.json",
       "bytes": 9794,
-      "integrity": "sha256-JkS+AccplaWRIIx5lb8dNQ6Ep/Q4+YNnm4clCDcg6b4="
+      "integrity": "sha256-DptHycbYC2QIuVFztfYEDbsijm71BZIg9ltDpWytLEQ="
     },
     {
       "path": "reading-progress.json",
@@ -445,7 +445,7 @@
     {
       "path": "chat-input.json",
       "bytes": 4031,
-      "integrity": "sha256-LpKK80ETyZrNnTkdiOE03dWkEOY/GZ4EcZpZBccXX6I="
+      "integrity": "sha256-vaacV1z3LV91MFTkuHobOz9f41F2xuw6GXD7qfd3g2o="
     },
     {
       "path": "chat-bubble.json",
@@ -454,18 +454,18 @@
     },
     {
       "path": "streaming-text.json",
-      "bytes": 3924,
-      "integrity": "sha256-PXRKduWLJv8G9GtXXA5TBCesRyCgjEntw5IuwZFpopo="
+      "bytes": 3934,
+      "integrity": "sha256-6NF9VHeD0KL+mtAm6u450H80qe38Ym3pkwuxFqsVCsA="
     },
     {
       "path": "reasoning.json",
       "bytes": 2779,
-      "integrity": "sha256-ZC/KPW7kwu2pez7qWvh7ts7JeNUsmOdMl8NMd2jvves="
+      "integrity": "sha256-R1y9rRpJz7CygcOLXsOqOIzREmiOR+2WdhIbzbBBfvo="
     },
     {
       "path": "tool-call.json",
       "bytes": 4555,
-      "integrity": "sha256-P3rEtj7wK/qcIRWhZlb8Y4pvhZeD64OU3nBZBnpAc1g="
+      "integrity": "sha256-nx7c/MqzAuqzoCWoadSlkXD6L/v2FiPFg6Gnq5Z1tOA="
     },
     {
       "path": "sources.json",
@@ -475,22 +475,22 @@
     {
       "path": "message-actions.json",
       "bytes": 3906,
-      "integrity": "sha256-oh70ArHiA+Yg2+djI88x9bxOXmNvTlTELIcxbl2+DNI="
+      "integrity": "sha256-q/LWCAbDvhBrfg42OYj1JRXc7GFA0litj6kAqaNoEK0="
     },
     {
       "path": "plan.json",
-      "bytes": 3642,
-      "integrity": "sha256-iDzca+7TmPtVBqClvUjOeRIJ2WWzPRMyPv630hRb7YA="
+      "bytes": 3649,
+      "integrity": "sha256-FGtVr35PqoJ0C3MJw7mY9CTh5dhogLnucPLfRI047/s="
     },
     {
       "path": "nudge.json",
       "bytes": 3023,
-      "integrity": "sha256-bJy3fI91FifeyMPf+AGi2eXkOQeAJ2yacCPtxNYEZIo="
+      "integrity": "sha256-h9D56iZBi3xZvX+gYE/BVTZyrBT2A+qVI3Ac1JjiZ6s="
     },
     {
       "path": "aura-tile.json",
       "bytes": 2794,
-      "integrity": "sha256-wvsc7lOTS83j/PpHSLrWr0ejXqYyAkfV5Qf9N6XlGnY="
+      "integrity": "sha256-tSW6HaGE9gGrO35Yq51hILJiyGeefv146Oku7tivG2k="
     },
     {
       "path": "voice-orb.json",
@@ -525,22 +525,22 @@
     {
       "path": "conversation.json",
       "bytes": 12276,
-      "integrity": "sha256-1waloDEw6Bix1hmewGhqHRuuXYo7g2grQBsfZiUTa+4="
+      "integrity": "sha256-KWo7S14pDFtUgsuiiOFht2HEanWYXfMvumDXYGO1QzQ="
     },
     {
       "path": "feedback-prompt.json",
-      "bytes": 10955,
-      "integrity": "sha256-HTxP4L/5AM7sl0bsnhUMvaFU979/abuQF8DBQye4mZo="
+      "bytes": 10961,
+      "integrity": "sha256-WnGbH8gfddS9pxX6ww/vr5ej0odydU1FuHn6UvPV4bI="
     },
     {
       "path": "call-controls.json",
       "bytes": 19424,
-      "integrity": "sha256-tuISJfUb/abf8PIrdxD/R7jQoFj/5qO8Lyr60c9HlmA="
+      "integrity": "sha256-wPqzYFBJOtb12h9kkjNKadbWerEdJssVy9tNGvof778="
     },
     {
       "path": "audio-player.json",
       "bytes": 24867,
-      "integrity": "sha256-14GtFrtJAtIz+HG+1pa/oMyPreizuUiJlTo2WVud1oU="
+      "integrity": "sha256-+oejRKz4md3hbn3XzFIOK1/wNGn+nT8ksZUoAOtkMds="
     },
     {
       "path": "greeting.json",
@@ -549,13 +549,13 @@
     },
     {
       "path": "text-reveal.json",
-      "bytes": 9889,
-      "integrity": "sha256-G5hDZErxCfX1VEzJ1Tzj4OKW1WY2EbyN3g2JQEBohUE="
+      "bytes": 9945,
+      "integrity": "sha256-1jNq5D2WYiiQGHlpXG3+ob24m/pVFOkMUKEwGu2pfsM="
     },
     {
       "path": "text-rotate.json",
-      "bytes": 11463,
-      "integrity": "sha256-y0bmunTADE9kuq3enGdWnlD7377wkwp52bSw9Kf8ieU="
+      "bytes": 11507,
+      "integrity": "sha256-KcpY+PZTb8Qecz2Mz6i2FehqUvNR2fwmuZTidj5NfeA="
     },
     {
       "path": "number-ticker.json",
@@ -570,22 +570,22 @@
     {
       "path": "text-scramble.json",
       "bytes": 7015,
-      "integrity": "sha256-nh3NYAjXm7oDAqQNDPOPyu7tXQ1yDPFLB/p6fGSsUyQ="
+      "integrity": "sha256-Y0PfdGJl7ZzjIws5sjkBdicYtqJcLS3tgIEpzAuAD04="
     },
     {
       "path": "typewriter.json",
-      "bytes": 9249,
-      "integrity": "sha256-Bsg6te5kNFZI0hh2p4UAu4p4uivEZ33+MPuRJAU0ExI="
+      "bytes": 9275,
+      "integrity": "sha256-dSQMKpO7+BfEaxPOsi9QEapxaRuFAvG1D5DxQ01KgtY="
     },
     {
       "path": "wave-text.json",
       "bytes": 7963,
-      "integrity": "sha256-nrhzGq1En08MWODAGkK82MCsrmyzGhH8rwMIfjb+SF4="
+      "integrity": "sha256-3yX9O3widIOi2ku3Xfgrc/VZInVEhgxNKTlMPH+c/oE="
     },
     {
       "path": "spoiler.json",
-      "bytes": 18044,
-      "integrity": "sha256-w171l54vlDk8wNroCbiIka/5G0mtdLEZzT3ttjnJjAk="
+      "bytes": 18078,
+      "integrity": "sha256-EyOzatrbRvkfiWhv5rRes+wlSaF1H092GuYmO46y1ec="
     },
     {
       "path": "highlight.json",
@@ -594,8 +594,8 @@
     },
     {
       "path": "code-morph.json",
-      "bytes": 16429,
-      "integrity": "sha256-8mxM2W46KIsT6mhP+VgEkrm/tGxlHcO4ZqhVym7LGP8="
+      "bytes": 16477,
+      "integrity": "sha256-Msv6qNpgUfRMcrL36tkVLjl+BmuObgGj4AUtdH0c3rc="
     },
     {
       "path": "icon-morph.json",
@@ -605,7 +605,7 @@
     {
       "path": "confetti.json",
       "bytes": 22032,
-      "integrity": "sha256-NulekYBWw3V3+JIl2z/+ervK87SKSFVBVSck2NPbn5c="
+      "integrity": "sha256-+BG1RD+CCS+xg/7vw9S5YJAmy9nUMadG4iGfilyGYXw="
     },
     {
       "path": "tilt-card.json",
@@ -635,7 +635,7 @@
     {
       "path": "carousel-3d.json",
       "bytes": 14854,
-      "integrity": "sha256-7Ob3Nbf4pD/hEwbZczDc/Gq0B6qCEBkp+EchJ2VCkLA="
+      "integrity": "sha256-k0/3FgwTK7G5AXspYAiAjfrdZs7KSjkPY99OSfOl3qQ="
     },
     {
       "path": "logo-orbit.json",
@@ -655,12 +655,12 @@
     {
       "path": "install-prompt.json",
       "bytes": 7933,
-      "integrity": "sha256-jE1P/pDyUdILkdOD3VSTETY0pafaKIVX+P9fin3RANE="
+      "integrity": "sha256-dLFq8sa0iq4tt54WNlz1iZLn45vBJeuXr52txePMRXU="
     },
     {
       "path": "network-status.json",
       "bytes": 4642,
-      "integrity": "sha256-ubETVD6yolKSs22HbSSlo2C+7xSe4RI5xdnF3iIglzw="
+      "integrity": "sha256-06e4Wm/Cn08nvarSJJcLeVsCx65+2WXvNfr6KFGl1G4="
     },
     {
       "path": "dynamic-island.json",
@@ -670,7 +670,7 @@
     {
       "path": "pull-to-refresh.json",
       "bytes": 14433,
-      "integrity": "sha256-l3VnYfjTFnN/9cGIgjakD94TQyrWf+jl1K7tUmWairo="
+      "integrity": "sha256-IiJDvqROWhLO63v7iPQNPf7bCPEuSEF7+wOZrSucAgU="
     },
     {
       "path": "story-progress.json",
@@ -680,47 +680,47 @@
     {
       "path": "segmented-control.json",
       "bytes": 7514,
-      "integrity": "sha256-1WwWC1ZRY6gUQ2nIq6XWnL24fLTuZtEumdCAcc6BfMo="
+      "integrity": "sha256-lNS1QL3ddb9WitrpeWQpQxfzWoTxhWZM09HoFg5Qg+A="
     },
     {
       "path": "number-input.json",
       "bytes": 11187,
-      "integrity": "sha256-dx4+/Z+HK8RvdOJxFOn7EVwoV5X2Oo6AcKJcc/WStJY="
+      "integrity": "sha256-aQScghI6gSHrL6DBSp6y5IeU3HwhfQ/2NPBNWDcI01k="
     },
     {
       "path": "password-input.json",
-      "bytes": 25984,
-      "integrity": "sha256-FFOCKVP59QZdXweeASpLIaaU7hW3YbC3yFFbcUUf5iA="
+      "bytes": 26010,
+      "integrity": "sha256-nsmIcOoQa/LFkTjxszplofPWzRA3RxUnAPiybyr3P7o="
     },
     {
       "path": "floating-label.json",
-      "bytes": 9469,
-      "integrity": "sha256-ax3TJjvVy8PEUWdz32bbm7APSGvGxsZS0F8SVxHQnMs="
+      "bytes": 9481,
+      "integrity": "sha256-B79+c7bDD2CUSFZM/6JDbHo+IATNdq5uleDLoWw8YBc="
     },
     {
       "path": "email-input.json",
-      "bytes": 21329,
-      "integrity": "sha256-kacqSzjTFeN5gLfBiaj9TV4taFuorTyVuR58qp9b78E="
+      "bytes": 21361,
+      "integrity": "sha256-Kygq5PFYOBVNscQEtbKV+Cc404RH6lvRFM2xuch57yo="
     },
     {
       "path": "expanding-search.json",
       "bytes": 8788,
-      "integrity": "sha256-VLIC6ZYp6ZZPqS83xC3F5Q9F0ybMyJw0ohkLLjCr/dw="
+      "integrity": "sha256-yNWaS8OyCwlAGEagQbyoR841sxqW04E459FaQOuwSzc="
     },
     {
       "path": "inline-edit.json",
-      "bytes": 7759,
-      "integrity": "sha256-4Ai23j3MjknHNLHF8doMjXyCwDnE+e4s0aEeTVtS9DY="
+      "bytes": 7769,
+      "integrity": "sha256-FoN8D3VQz6idEjFPB63x02Cc7Ic01/HjYyYs2SUvTFM="
     },
     {
       "path": "file-dropzone.json",
       "bytes": 19935,
-      "integrity": "sha256-23t9TqB1NAyhvcUoknz/tekei/ogYEsP6HjlYyYHIAc="
+      "integrity": "sha256-aowWyt1mdNZ/HBm8s+kUC2jq/yQHK9PO0qJZeMqkmo4="
     },
     {
       "path": "color-swatches.json",
       "bytes": 11573,
-      "integrity": "sha256-+88kpsUILT6S0COAP3HS9QZFV1b2mXOh0l99QJux3Nc="
+      "integrity": "sha256-qYlz7GPsmCMq5GzD++MN8FPUwvLAu+mBT8FZT7tpvdc="
     },
     {
       "path": "color-picker.json",
@@ -740,42 +740,42 @@
     {
       "path": "hold-button.json",
       "bytes": 15798,
-      "integrity": "sha256-JOzjHOmX5Lsfemr4LOeyUrBlCvQUS5YDc7QWpKIjFbQ="
+      "integrity": "sha256-rD4Rp+cNqIgkEQGM2oUDpwuKk/aP/2SIrZu+RKWkblY="
     },
     {
       "path": "copy-button.json",
-      "bytes": 10713,
-      "integrity": "sha256-JS1PHHTmm+d7sLL/dhPTdeiw+M4mqN4b+y5ndOdYgW4="
+      "bytes": 10773,
+      "integrity": "sha256-G4jM/7WEChy3qJ8W5Jx9MJ62bZdoR6sl8AUO/DC5XIg="
     },
     {
       "path": "upload-button.json",
       "bytes": 11834,
-      "integrity": "sha256-huoPfDgnz59WahoNkRz0XJzZd8667x0iE7b+M0GeHNY="
+      "integrity": "sha256-hh9bDYt/hYrM76SI39JAYPrpbCzDTI9/+CAWs6PWceo="
     },
     {
       "path": "download-button.json",
-      "bytes": 13140,
-      "integrity": "sha256-ftla2I8clpBSCp8xzEfKjSnOXaKpH9C0ecJAForzuZE="
+      "bytes": 13158,
+      "integrity": "sha256-maJqOJaexOj+PGRItYbkPtr4noK40wEUVzwXb6Yo+h4="
     },
     {
       "path": "async-button.json",
       "bytes": 9187,
-      "integrity": "sha256-Wi3ypbjD676GdkYyQUu55MpxzUVb+/DmRMM5AsaqeOY="
+      "integrity": "sha256-mtsojco4Qt29TRvtua/jpiZaJMwZg22DA1aV10e62Cc="
     },
     {
       "path": "send-button.json",
       "bytes": 10017,
-      "integrity": "sha256-fzbh3PJCpPfeEonCybscaAcKu5LAzxdDU3pXACBHATY="
+      "integrity": "sha256-REkbrFZLAPHSZ1fbXOQ7VV5x2+B32rIRRyFr5eH7xI0="
     },
     {
       "path": "slide-to-confirm.json",
       "bytes": 13018,
-      "integrity": "sha256-sto49Q8TceH23haHTZ8wxKB57eTnesgQXjjshqKMi4Y="
+      "integrity": "sha256-hCY94dxvtgMuu4ps0PsigMwPWud8ch0G7QdT71I16Es="
     },
     {
       "path": "share-button.json",
       "bytes": 10914,
-      "integrity": "sha256-LFyEPFhi38zL359Ye1jlcKS8X0IeiUbgxkTlmuY5vf8="
+      "integrity": "sha256-r6HZ6tZJK2pYz/V4IVOpLnQ++BXtex17T/51ZKz+ISk="
     },
     {
       "path": "like-button.json",
@@ -800,12 +800,12 @@
     {
       "path": "reactions.json",
       "bytes": 13355,
-      "integrity": "sha256-1pLbkq4J8pILG/d4l3QX+nunlP9a8dCxRi9cjl8M4ZE="
+      "integrity": "sha256-L5EHYNXPwbhmGcf050j9C4tFWLTB+jl0/fnSb/FS3Pk="
     },
     {
       "path": "notification-bell.json",
-      "bytes": 10310,
-      "integrity": "sha256-4ALQuFKC/lEvQhnhTC6MwW5BBkWgiyryhRu9eSIS6AI="
+      "bytes": 10338,
+      "integrity": "sha256-1fPSxHfJimtYhdExjpvwfuitmLi4Z1X2Q5wNswGmcMY="
     },
     {
       "path": "theme-toggle.json",
@@ -815,7 +815,7 @@
     {
       "path": "sparkline.json",
       "bytes": 10317,
-      "integrity": "sha256-762aQJNvwTf6dnYWRusWbdNrU7Xw+ICpY5ViRJJoF+E="
+      "integrity": "sha256-P1pawmEViiUP3a5kbVEXlRryv7U/Ka46lClWP2Zpmh8="
     },
     {
       "path": "bar-chart.json",
@@ -829,18 +829,18 @@
     },
     {
       "path": "heatmap.json",
-      "bytes": 13641,
-      "integrity": "sha256-QZn286tbJJHMWyJupr3YD4HqBv8kKgHWVcfhDFC837Q="
+      "bytes": 13649,
+      "integrity": "sha256-CLAYfiV5zua2X+ycjPGHadJtoL8N/THkJ2B1WALh+Aw="
     },
     {
       "path": "stat.json",
       "bytes": 12116,
-      "integrity": "sha256-1HI96l930ahOqUUOc5OiKiijB7CpE/xA9dXZ/LjmP2I="
+      "integrity": "sha256-hQ5zSoJtq2AZe1+XXtJXWPFYvOmEnpGDlxqmyeErYXg="
     },
     {
       "path": "leaderboard.json",
       "bytes": 8753,
-      "integrity": "sha256-lqxuqdJVSWXv5XYyhvUjDRhT5G9NYdvfuZigG1gP7rk="
+      "integrity": "sha256-Pg70IMkCn8kMgdTYYBZsX7KK8CCjiQ7jMO/l8OSn/fk="
     },
     {
       "path": "uptime-bar.json",
@@ -850,7 +850,7 @@
     {
       "path": "relative-time.json",
       "bytes": 11788,
-      "integrity": "sha256-BcwZ43kW1J2UW+7bx6+ffD9EDgbitoqaXj/79T4FCG4="
+      "integrity": "sha256-5/F17KfK3lObdLCkBzgXHQLhMNUWEO4PoJTydOVC1EI="
     },
     {
       "path": "assistant-chat.json",
@@ -859,63 +859,63 @@
     },
     {
       "path": "voice-mode.json",
-      "bytes": 2589,
-      "integrity": "sha256-zPsXWuoh4DWDYrtwMpKYUA9L0+EldIOTURw9I6HKrwU="
+      "bytes": 2607,
+      "integrity": "sha256-cG9NXtHTNykEUebPMMtBkAyYQWLabOQgn1vCfGWRXXo="
     },
     {
       "path": "personalize.json",
       "bytes": 3786,
-      "integrity": "sha256-ausmySMOv8m/EM2MYv1zv5GxKwiOUwFt+EU6gVdSNIk="
+      "integrity": "sha256-MJ9M4ONLXn4vbATj9nqmoE8nP1P/y/S8SLKTX2s5VWk="
     },
     {
       "path": "agent-dashboard.json",
-      "bytes": 4872,
-      "integrity": "sha256-9zasTEdBSe1U40OtUZAQfFEDppv48SvO/R+MGXrWRf0="
+      "bytes": 4916,
+      "integrity": "sha256-4lhmDvBx4a9WGX5NyVefJwPhEZs5t2AqoL48ssoggvc="
     },
     {
       "path": "agent-run.json",
       "bytes": 4033,
-      "integrity": "sha256-iVxHES2MCs+6apQx8QukG5nW9DedZnLZXL1EEXW2t2g="
+      "integrity": "sha256-AtF4RNjLCF8Gc65ZH3zFkanFYP1c9ZLUeHSV0bgLl5Q="
     },
     {
       "path": "sidebar-layout.json",
       "bytes": 6747,
-      "integrity": "sha256-bSW8P/gnfhD+Ks+0OheMjatvP0a2bolSUT1ZKZg+VO8="
+      "integrity": "sha256-5LudQsHWvBJ0KKphK/MC/A+bjezFUsmbQGaSiRvZAdg="
     },
     {
       "path": "login.json",
       "bytes": 3574,
-      "integrity": "sha256-Mw7wWFy9eh5+TzQDelJ2VsnSyg4+DDj5w3xM6mZnVoo="
+      "integrity": "sha256-tj3tyKvFH+I5M0sQ6SujRlCj/Pnbdb8xoTyx/3Uc8CM="
     },
     {
       "path": "signup.json",
       "bytes": 3058,
-      "integrity": "sha256-o5DjtcXRE5Oz4QMdSm4DddhM5Ycd83qJ5k8L/pOmKi4="
+      "integrity": "sha256-BSNCdHXvTmxhLtfdYdI0n5o6+XLqWbWSbWEA9WioIkQ="
     },
     {
       "path": "otp.json",
-      "bytes": 2206,
-      "integrity": "sha256-KAPfmkXY6miPmuXkiiCV0xgX9nMZ0/hwCaQFKX+9jYE="
+      "bytes": 2234,
+      "integrity": "sha256-M2uO3xK1Y1liesXT4e1lfFiuCfo2VgZ9jm0i/jOZx7Q="
     },
     {
       "path": "mobile-assistant.json",
-      "bytes": 7608,
-      "integrity": "sha256-N/ZuX+rPsDQbs6ZYMonOIyJa0xRHEt6nexyI4pDtqWI="
+      "bytes": 7620,
+      "integrity": "sha256-dRxu8F2hA9AlYaRK9FeDtmnBQkT4HfCk/6LNNO67PlM="
     },
     {
       "path": "product-landing.json",
-      "bytes": 7520,
-      "integrity": "sha256-9HPM1i+ZyJgDdLNHVzH4jV6nN53wjm83MjVjl2ihrRQ="
+      "bytes": 7530,
+      "integrity": "sha256-YCddS527tyg2Z1EndOhPRpQGj/aTuwbSTuwKXcoA5U4="
     },
     {
       "path": "utils.json",
       "bytes": 1194,
-      "integrity": "sha256-IWHaQDF6qwOBEhkQjtgSDCjxkCnTv+pxGmP4MiQq8Pc="
+      "integrity": "sha256-3fdIy5t/qsflrmAQ1YXrBkPDXCmX4ef7CzUdkNGJgHg="
     },
     {
       "path": "registry.json",
-      "bytes": 2041618,
-      "integrity": "sha256-RiEJr8pOilAnDPivxv3J4WCh0byZB7VSn74DxCC1/tI="
+      "bytes": 2042461,
+      "integrity": "sha256-B3NZJe8GO14Tz2dPjEOD+81YLZ6V2NmDu3n//f1Ad/4="
     }
   ]
 }

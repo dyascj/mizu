@@ -5,8 +5,8 @@
   "title": "Data Table",
   "description": "TanStack-powered tables whose rows glide when sorted, with a bulk action bar that rises for selections.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0",
-    "@tanstack/svelte-table@^9.2.4"
+    "@lucide/svelte@^1.94.0",
+    "@tanstack/svelte-table@^9.3.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/motion.json",

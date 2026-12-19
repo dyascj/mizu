@@ -5,7 +5,7 @@
   "title": "Call Controls",
   "description": "Accept turns into hang up as the call controls unfold out of it.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/motion.json",

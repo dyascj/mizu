@@ -6,8 +6,8 @@
   "description": "A month grid with a contrasting selected day.",
   "dependencies": [
     "@internationalized/date@^3.12.4",
-    "@lucide/svelte@^1.48.0",
-    "bits-ui@^2.19.3"
+    "@lucide/svelte@^1.94.0",
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/button.json",

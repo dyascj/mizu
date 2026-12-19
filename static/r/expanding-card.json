@@ -5,7 +5,7 @@
   "title": "Expanding Card",
   "description": "Grows from its slot into a detail view and folds back when you are done.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",

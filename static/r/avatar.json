@@ -5,7 +5,7 @@
   "title": "Avatar",
   "description": "A rounded image with a graceful fallback and a status badge that morphs between presences.",
   "dependencies": [
-    "bits-ui@^2.19.3"
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",
