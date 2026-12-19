@@ -659,9 +659,9 @@
 				onclick={cycleRate}
 			>
 				{#key rate}
-					<span class="grid place-items-center" in:arrive={{ y: 10 }} out:depart={{ y: -8 }}
-						>{rate}x</span
-					>
+					<span class="grid place-items-center" in:arrive={{ y: 10 }} out:depart={{ y: -8 }}>
+						{rate}x
+					</span>
 				{/key}
 			</button>
 		</div>

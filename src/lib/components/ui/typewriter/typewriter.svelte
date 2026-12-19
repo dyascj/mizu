@@ -162,25 +162,27 @@
 	<span class="sr-only">{spoken}</span>
 	<!-- Reserves the widest state, so the line is laid out once and the prefix
 	     never moves as the word grows toward the end of the line. -->
-	<span aria-hidden="true" class="invisible col-start-1 row-start-1"
-		>{prefix ? `${prefix} ` : ''}{longest}{@render caret()}</span
-	>
-	<span aria-hidden="true" class="col-start-1 row-start-1 text-start"
-		>{prefix ? `${prefix} ` : ''}{#if reduced}<span class="inline-grid"
-				>{#each words as option, i (i)}<span
+	<span aria-hidden="true" class="invisible col-start-1 row-start-1">
+		{prefix ? `${prefix} ` : ''}{longest}{@render caret()}
+	</span>
+	<span aria-hidden="true" class="col-start-1 row-start-1 text-start">
+		{prefix ? `${prefix} ` : ''}{#if reduced}<span class="inline-grid">
+				{#each words as option, i (i)}<span
 						class={cn(
 							'col-start-1 row-start-1 transition-opacity duration-(--duration-deliberate) ease-in-out',
 							i !== index && 'opacity-0'
-						)}>{option}</span
-					>{/each}</span
-			>{:else}<span class="relative inline-block"
-				><span class="typewriter-selection"></span><span class="relative"
-					>{#each letters as letter, i (i)}<span class={i >= inkFrom ? 'typewriter-ink' : undefined}
-							>{letter}</span
-						>{/each}</span
-				></span
-			>{@render caret()}{/if}</span
-	>
+						)}
+					>
+						{option}
+					</span>{/each}
+			</span>{:else}<span class="relative inline-block">
+				<span class="typewriter-selection"></span><span class="relative">
+					{#each letters as letter, i (i)}<span class={i >= inkFrom ? 'typewriter-ink' : undefined}>
+							{letter}
+						</span>{/each}
+				</span>
+			</span>{@render caret()}{/if}
+	</span>
 </span>
 
 <style>

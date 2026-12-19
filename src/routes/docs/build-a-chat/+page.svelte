@@ -106,8 +106,9 @@
 	</p>
 	<div class="bg-card mb-3 flex flex-col gap-2.5 rounded-2xl p-6 shadow-sm" data-no-toc>
 		<ChatBubble role="user" animate={false}>Find somewhere quiet for dinner Saturday.</ChatBubble>
-		<ChatBubble role="assistant" animate={false}>On it. Checking your usual spots first.</ChatBubble
-		>
+		<ChatBubble role="assistant" animate={false}>
+			On it. Checking your usual spots first.
+		</ChatBubble>
 	</div>
 	<CodeBlock code={stepMessages} />
 
@@ -166,8 +167,9 @@
 		Stacked in order inside a card, the pieces read as one screen: messages, the work, the streaming
 		answer, the composer. The finished version ships as the Assistant chat block; grab the whole
 		thing with one command or copy its source from the
-		<a href="/blocks#assistant-chat" class="text-primary font-medium hover:underline">Blocks page</a
-		>.
+		<a href="/blocks#assistant-chat" class="text-primary font-medium hover:underline">
+			Blocks page
+		</a>.
 	</p>
 	<CopyCommand
 		command={`npx shadcn-svelte@latest add ${registryPinnedBase}/assistant-chat.json`}

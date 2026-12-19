@@ -5,7 +5,7 @@
   "title": "Segmented Control",
   "description": "A pill track of mutually exclusive options with a thumb that springs to the selection.",
   "dependencies": [
-    "bits-ui@^2.19.3"
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",

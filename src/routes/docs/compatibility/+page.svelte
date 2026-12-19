@@ -21,9 +21,9 @@
 
 	<h2 class="font-display mt-10 mb-3 text-xl font-semibold">Pinned by default</h2>
 	<p class="text-muted-foreground mb-3 leading-relaxed">
-		Documentation commands use the immutable <code class="font-mono"
-			>v{siteConfig.registryVersion}</code
-		>
+		Documentation commands use the immutable <code class="font-mono">
+			v{siteConfig.registryVersion}
+		</code>
 		registry. The same URL will always return the same source, dependency ranges, and integrity manifest.
 	</p>
 	<CopyCommand command={pinned} />
@@ -58,7 +58,9 @@
 		recorded in the
 		<a
 			href="{siteConfig.repo}/blob/main/CHANGELOG.md"
-			class="text-primary font-medium hover:underline">changelog</a
-		>.
+			class="text-primary font-medium hover:underline"
+		>
+			changelog
+		</a>.
 	</p>
 </article>

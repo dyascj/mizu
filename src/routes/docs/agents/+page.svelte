@@ -33,14 +33,18 @@ npx shadcn-svelte@latest add ${registryPinnedBase}/<slug>.json`;
 			href="https://agents.md"
 			target="_blank"
 			rel="noreferrer"
-			class="text-primary font-medium hover:underline">AGENTS.md</a
+			class="text-primary font-medium hover:underline"
 		>
+			AGENTS.md
+		</a>
 		is a README for agents: most coding agents read it from your project root automatically. Mizu maintains
 		a canonical one at
 		<a
 			href="{base}/AGENTS.md"
-			class="text-primary font-mono text-[0.9em] font-medium hover:underline">{base}/AGENTS.md</a
+			class="text-primary font-mono text-[0.9em] font-medium hover:underline"
 		>
+			{base}/AGENTS.md
+		</a>
 		covering install commands, the composition patterns, and the design rules an agent must not violate.
 		One command adds it:
 	</p>
@@ -52,9 +56,9 @@ npx shadcn-svelte@latest add ${registryPinnedBase}/<slug>.json`;
 
 	<h2 class="mt-10 mb-3 text-xl font-semibold">2. Point tools that use their own file</h2>
 	<p class="text-muted-foreground mb-3 leading-relaxed">
-		Claude Code reads <code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]"
-			>CLAUDE.md</code
-		>
+		Claude Code reads <code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">
+			CLAUDE.md
+		</code>
 		first, and Cursor reads
 		<code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">.cursor/rules</code>. A
 		one-line pointer is enough; both follow it:
@@ -65,8 +69,10 @@ npx shadcn-svelte@latest add ${registryPinnedBase}/<slug>.json`;
 	<p class="text-muted-foreground mb-3 leading-relaxed">
 		<a
 			href="{base}/llms.txt"
-			class="text-primary font-mono text-[0.9em] font-medium hover:underline">{base}/llms.txt</a
+			class="text-primary font-mono text-[0.9em] font-medium hover:underline"
 		>
+			{base}/llms.txt
+		</a>
 		lists every component and block with its description, docs link, and registry URL. The registry itself
 		serves clean JSON per item, so an agent can discover a component and install it with its whole dependency
 		tree in one command. If you are prompting an agent cold, this is all it needs:

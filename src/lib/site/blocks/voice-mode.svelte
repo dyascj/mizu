@@ -33,8 +33,10 @@
 				onclick={() => {
 					ended = false;
 					muted = false;
-				}}>Start again</Button
-			>{:else}
+				}}
+			>
+				Start again
+			</Button>{:else}
 			<Button
 				variant={muted ? 'primary' : 'outline'}
 				size="icon"

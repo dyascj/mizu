@@ -56,8 +56,9 @@
 									target={link.external ? '_blank' : undefined}
 									rel={link.external ? 'noreferrer' : undefined}
 									class="text-muted-foreground hover:text-foreground text-sm transition-colors duration-(--duration-fast)"
-									>{link.label}</a
 								>
+									{link.label}
+								</a>
 							</li>
 						{/each}
 					</ul>
@@ -73,8 +74,9 @@
 					target="_blank"
 					rel="noreferrer"
 					class="text-foreground decoration-foreground/30 hover:decoration-foreground underline underline-offset-4 transition-colors"
-					>CJ Dyas</a
 				>
+					CJ Dyas
+				</a>
 			</p>
 			<p>MIT license</p>
 		</div>

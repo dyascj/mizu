@@ -372,12 +372,15 @@
 				<span
 					aria-hidden={count > 0}
 					class={cn('col-start-1 row-start-1', count === 0 ? swapShown : swapHidden)}
-					>Select all</span
 				>
+					Select all
+				</span>
 				<span
 					aria-hidden={count === 0}
-					class={cn('col-start-1 row-start-1', count > 0 ? swapShown : swapHidden)}>Clear</span
+					class={cn('col-start-1 row-start-1', count > 0 ? swapShown : swapHidden)}
 				>
+					Clear
+				</span>
 			</button>
 			{@render actions?.(selected)}
 		</div>

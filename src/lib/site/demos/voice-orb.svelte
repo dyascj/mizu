@@ -102,7 +102,9 @@
 			class="text-foreground underline underline-offset-4"
 			href="https://orb-ui.com/"
 			target="_blank"
-			rel="noreferrer">Orb UI</a
-		> by Alexander Chen, under the MIT license.
+			rel="noreferrer"
+		>
+			Orb UI
+		</a> by Alexander Chen, under the MIT license.
 	</p>
 </div>

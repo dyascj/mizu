@@ -152,8 +152,9 @@
 					<span
 						style:transition-delay="{letterDelay(index)}ms"
 						class="inline-block whitespace-pre transition-[translate] duration-(--duration-fast) ease-out group-data-floated/label:-translate-y-[0.7rem] group-data-floated/label:duration-(--duration-base) motion-reduce:transition-none"
-						>{letter}</span
 					>
+						{letter}
+					</span>
 				{/each}
 			</span>
 		</label>

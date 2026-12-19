@@ -28,9 +28,9 @@
 				>
 					<span class="font-mono text-xs tabular-nums">0{i + 1}</span>
 					<TextScramble text={item.label} class="font-mono text-2xl tracking-tight" />
-					<span class={['ms-auto text-xs', active !== item.label && 'text-muted-foreground']}
-						>{item.detail}</span
-					>
+					<span class={['ms-auto text-xs', active !== item.label && 'text-muted-foreground']}>
+						{item.detail}
+					</span>
 				</button>
 			</li>
 		{/each}

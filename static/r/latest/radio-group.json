@@ -5,7 +5,7 @@
   "title": "Radio Group",
   "description": "A single choice with keyboard navigation, as rows or cards with a gliding selection ring.",
   "dependencies": [
-    "bits-ui@^2.19.3"
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/motion.json",

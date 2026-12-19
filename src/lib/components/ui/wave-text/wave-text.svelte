@@ -184,11 +184,11 @@
 	class={cn('relative cursor-default select-none', className)}
 >
 	<span class="sr-only">{text}</span>
-	<span aria-hidden="true"
-		>{#each words as word, w (w)}{w > 0 ? ' ' : ''}<span class="inline-block whitespace-nowrap"
-				>{#each word as char, c (c)}<span data-letter class="inline-block origin-bottom"
-						>{char}</span
-					>{/each}</span
-			>{/each}</span
-	>
+	<span aria-hidden="true">
+		{#each words as word, w (w)}{w > 0 ? ' ' : ''}<span class="inline-block whitespace-nowrap">
+				{#each word as char, c (c)}<span data-letter class="inline-block origin-bottom">
+						{char}
+					</span>{/each}
+			</span>{/each}
+	</span>
 </svelte:element>

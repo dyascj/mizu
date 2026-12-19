@@ -2,7 +2,7 @@
 
 This file is for AI coding agents working on the Mizu repo itself. If you are building an app WITH Mizu, use the consumer guide at https://mizu-ui.com/AGENTS.md instead.
 
-Mizu is the design system for AI products: a shadcn-style Svelte 5 component library plus its docs site (mizu-ui.com). Stack: SvelteKit 2, Svelte 5 runes, Tailwind v4, bits-ui, tailwind-variants, pnpm, Node 22.
+Mizu is the design system for AI products: a shadcn-style Svelte 5 component library plus its docs site (mizu-ui.com). Stack: SvelteKit 3, Svelte 5 runes, Tailwind v4, bits-ui, tailwind-variants, pnpm, Node 22.
 
 ## Commands
 

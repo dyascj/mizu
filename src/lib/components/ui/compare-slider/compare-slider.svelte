@@ -283,14 +283,18 @@
 			bind:this={beforeTag}
 			aria-hidden="true"
 			class={cn(tag, 'left-4')}
-			style="opacity: {tagOpacity(initial)}">{beforeLabel}</span
+			style="opacity: {tagOpacity(initial)}"
 		>
+			{beforeLabel}
+		</span>
 		<span
 			bind:this={afterTag}
 			aria-hidden="true"
 			class={cn(tag, 'right-4')}
-			style="opacity: {tagOpacity(100 - initial)}">{afterLabel}</span
+			style="opacity: {tagOpacity(100 - initial)}"
 		>
+			{afterLabel}
+		</span>
 	{/if}
 
 	<!-- Full width, so its translateX percentage matches the clip inset. -->

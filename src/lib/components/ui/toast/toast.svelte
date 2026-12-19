@@ -287,8 +287,9 @@
 						<p class="text-muted-foreground mt-0.5 text-sm">{toast.description}</p>
 					{/if}
 					{#if toast.undo}
-						<span class="sr-only">Press {toast.undo.label ?? 'Undo'} or {shortcut} to restore.</span
-						>
+						<span class="sr-only">
+							Press {toast.undo.label ?? 'Undo'} or {shortcut} to restore.
+						</span>
 					{/if}
 					{#if toast.action && !toast.undo}
 						<button

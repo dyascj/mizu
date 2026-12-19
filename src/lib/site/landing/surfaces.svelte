@@ -77,7 +77,8 @@
 		<a
 			href="/blocks?category={active.category}"
 			class="text-foreground/80 hover:text-foreground inline-flex items-center gap-1.5 text-sm font-medium transition-colors"
-			>Copy this screen <ArrowRight class="size-4" /></a
 		>
+			Copy this screen <ArrowRight class="size-4" />
+		</a>
 	</div>
 </section>

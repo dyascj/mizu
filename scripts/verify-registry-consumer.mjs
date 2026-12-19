@@ -127,28 +127,20 @@ function writeConsumerFiles(fixtureDir, items) {
 		) + '\n'
 	);
 	writeFileSync(
-		join(fixtureDir, 'svelte.config.js'),
-		`import { vitePreprocess } from '@sveltejs/vite-plugin-svelte';
-
-export default {
-	preprocess: vitePreprocess()
-};
-`
-	);
-	writeFileSync(
 		join(fixtureDir, 'vite.config.ts'),
 		`import { sveltekit } from '@sveltejs/kit/vite';
 import { defineConfig } from 'vite';
 
 export default defineConfig({
-	plugins: [sveltekit()]
+	// SvelteKit 3 apps have no $lib unless they ask for it. Registry source imports $lib.
+	plugins: [sveltekit({ alias: { $lib: 'src/lib' } })]
 });
 `
 	);
 	writeFileSync(
 		join(fixtureDir, 'tsconfig.json'),
 		`{
-	"extends": "./.svelte-kit/tsconfig.json",
+	"extends": "$app/tsconfig",
 	"compilerOptions": {
 		"allowJs": true,
 		"checkJs": true,
@@ -159,7 +151,8 @@ export default defineConfig({
 		"sourceMap": true,
 		"strict": true,
 		"moduleResolution": "bundler"
-	}
+	},
+	"include": ["src", "*"]
 }
 `
 	);

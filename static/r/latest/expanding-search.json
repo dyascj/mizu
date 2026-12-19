@@ -5,7 +5,7 @@
   "title": "Expanding Search",
   "description": "Opens from a circle into a search field, and closes faster than it opens.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/utils.json"

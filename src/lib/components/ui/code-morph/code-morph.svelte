@@ -282,8 +282,10 @@
 					class={cn(
 						'focus-visible:ring-ring h-8 shrink-0 rounded-full px-3 text-sm font-medium whitespace-nowrap transition-[color,scale] duration-(--duration-fast) ease-out outline-none select-none focus-visible:ring-2 active:scale-[0.96]',
 						i === view.step ? 'text-foreground' : 'text-muted-foreground hover:text-foreground'
-					)}>{s.label}</button
+					)}
 				>
+					{s.label}
+				</button>
 			{/each}
 		</div>
 		<CopyButton value={code} label="Copy code" size="sm" />
@@ -345,17 +347,19 @@
 							t.state === 'enter' && 'code-morph-enter',
 							t.state === 'exit' && 'code-morph-exit'
 						)}
-						style:transform="translate({t.col}ch, {t.row * LINE}px)">{t.text}</span
+						style:transform="translate({t.col}ch, {t.row * LINE}px)"
 					>
+						{t.text}
+					</span>
 				{/each}
 			</div>
 		</div>
 	</div>
 
 	<div class="flex h-12 items-center gap-3 px-4 text-sm">
-		<span class="text-muted-foreground shrink-0 font-medium tabular-nums"
-			>{view.step + 1}/{steps.length}</span
-		>
+		<span class="text-muted-foreground shrink-0 font-medium tabular-nums">
+			{view.step + 1}/{steps.length}
+		</span>
 		<div class="grid min-w-0 flex-1">
 			{#key view.step}
 				<p

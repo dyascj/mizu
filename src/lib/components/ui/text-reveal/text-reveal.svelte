@@ -174,21 +174,24 @@
 	<span class="sr-only">{text}</span>
 	<span aria-hidden="true">
 		{#key text}
-			{#each tokens as token, i (i)}{#if token.units}<span class="inline-block whitespace-nowrap"
-						>{#each token.units as unit (unit.index)}{#if scrub}<span
+			{#each tokens as token, i (i)}{#if token.units}<span class="inline-block whitespace-nowrap">
+						{#each token.units as unit (unit.index)}{#if scrub}<span
 									class="scrub-unit inline-block"
 									style:--from={(unit.index / Math.max(count - 1, 1)) * (1 - WINDOW)}
 									style:--to={(unit.index / Math.max(count - 1, 1)) * (1 - WINDOW) + WINDOW}
-									>{unit.text}</span
-								>{:else}<span
+								>
+									{unit.text}
+								</span>{:else}<span
 									class={cn(
 										'reveal-unit inline-block',
 										playing && animation,
 										waiting && 'opacity-0'
 									)}
-									style:--index={unit.index}>{unit.text}</span
-								>{/if}{/each}</span
-					>{:else}{token.text}{/if}{/each}
+									style:--index={unit.index}
+								>
+									{unit.text}
+								</span>{/if}{/each}
+					</span>{:else}{token.text}{/if}{/each}
 		{/key}
 	</span>
 </svelte:element>

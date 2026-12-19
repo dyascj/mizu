@@ -5,7 +5,7 @@
   "title": "Share Button",
   "description": "Opens in place into share targets, and the link turns into a check once copied.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",

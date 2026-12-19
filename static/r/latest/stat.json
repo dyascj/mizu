@@ -5,7 +5,7 @@
   "title": "Stat",
   "description": "A figure that counts up, and rolls back through its history as you scrub the trend.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/latest/motion.json",

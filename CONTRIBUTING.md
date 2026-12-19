@@ -6,7 +6,7 @@ Participation is governed by `CODE_OF_CONDUCT.md`. Use the issue templates and `
 
 ## Development
 
-Mizu supports Node 22 and 24 with pnpm 10.28.
+Mizu supports Node 22 (22.17 or later) and 24 with pnpm 10.28.
 
 ```bash
 pnpm install

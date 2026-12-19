@@ -52,16 +52,16 @@
 			</span>
 		{/if}
 		<span class="min-w-0 flex-1">
-			<span class={cn('block truncate font-medium', state === 'running' && 'tool-shimmer')}
-				>{name}</span
-			>
+			<span class={cn('block truncate font-medium', state === 'running' && 'tool-shimmer')}>
+				{name}
+			</span>
 			{#if detail}
 				<span class="text-muted-foreground block truncate text-xs">{detail}</span>
 			{/if}
 			<!-- The icon alone shows the state, so it is spoken too. -->
-			<span class="sr-only"
-				>{state === 'running' ? 'Running' : state === 'done' ? 'Done' : 'Failed'}</span
-			>
+			<span class="sr-only">
+				{state === 'running' ? 'Running' : state === 'done' ? 'Done' : 'Failed'}
+			</span>
 		</span>
 		{#if children && state !== 'running'}
 			<ChevronDown

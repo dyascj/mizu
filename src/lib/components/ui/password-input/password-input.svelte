@@ -378,8 +378,10 @@
 								? 'opacity-100 blur-none duration-(--duration-base)'
 								: 'opacity-0 blur-[4px] duration-(--duration-fast) ease-in',
 							word === 'Weak' ? 'text-destructive' : 'text-foreground'
-						)}>{word}</span
+						)}
 					>
+						{word}
+					</span>
 				{/each}
 			</span>
 		</div>

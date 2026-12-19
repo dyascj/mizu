@@ -5,7 +5,7 @@
   "title": "Confetti",
   "description": "A burst of confetti for moments worth celebrating, as a button or a confetti() call.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",

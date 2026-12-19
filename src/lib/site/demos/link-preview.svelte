@@ -68,8 +68,10 @@
 			title="pgvector/pgvector"
 			source="github.com"
 			description="Open-source vector similarity search for Postgres, with exact and approximate nearest neighbor search."
-			image={repoThumb}>pgvector README</LinkPreview
+			image={repoThumb}
 		>
+			pgvector README
+		</LinkPreview>
 		explains. Match the index to your embedding size, since
 		<LinkPreview
 			href="https://supabase.com/docs/guides/ai/vector-indexes/hnsw-indexes"
@@ -78,7 +80,9 @@
 			title="HNSW indexes"
 			source="supabase.com"
 			description="How HNSW builds a layered graph for fast approximate search, and when to choose it."
-			image={articleThumb}>one index serves one dimension</LinkPreview
-		>.
+			image={articleThumb}
+		>
+			one index serves one dimension
+		</LinkPreview>.
 	</p>
 </div>

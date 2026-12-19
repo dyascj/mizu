@@ -67,9 +67,9 @@
 			<span class="text-muted-foreground block">{person.handle}</span>
 			<span class="mt-2 block text-pretty">{person.bio}</span>
 			<span class="text-muted-foreground mt-3 flex gap-4">
-				<span
-					><span class="text-foreground font-semibold tabular-nums">{person.prompts}</span> prompts</span
-				>
+				<span>
+					<span class="text-foreground font-semibold tabular-nums">{person.prompts}</span> prompts
+				</span>
 				<span>
 					<span class="text-foreground font-semibold tabular-nums">
 						{(person.followers + (following[person.id] ? 1 : 0)).toLocaleString('en-US')}

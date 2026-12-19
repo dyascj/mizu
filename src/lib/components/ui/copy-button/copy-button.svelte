@@ -239,8 +239,10 @@
 							<span
 								class="col-start-1 row-start-1 block origin-[50%_50%_-0.5em] backface-hidden"
 								in:flipIn={{ index }}
-								out:flipOut={{ index }}>{letters[index] ?? ' '}</span
+								out:flipOut={{ index }}
 							>
+								{letters[index] ?? ' '}
+							</span>
 						{/key}
 					</span>
 				{/each}
@@ -252,8 +254,10 @@
 						data-word
 						class="col-start-1 row-start-1 block origin-[50%_50%_-0.5em] backface-hidden"
 						in:flipIn={{ index: 0 }}
-						out:flipOut={{ index: 0 }}>{shown}</span
+						out:flipOut={{ index: 0 }}
 					>
+						{shown}
+					</span>
 				{/key}
 			</span>
 		{/if}

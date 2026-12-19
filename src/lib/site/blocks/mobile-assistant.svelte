@@ -117,9 +117,9 @@
 							style:--index={index}
 						>
 							<span class="block text-sm font-medium">{starter.title}</span>
-							<span class="text-muted-foreground mt-1 block text-xs leading-relaxed"
-								>{starter.detail}</span
-							>
+							<span class="text-muted-foreground mt-1 block text-xs leading-relaxed">
+								{starter.detail}
+							</span>
 						</button>
 					{/each}
 				</div>
@@ -130,8 +130,9 @@
 						type="button"
 						onclick={() => (offline = !offline)}
 						class="text-muted-foreground hover:text-foreground -me-2 min-h-11 rounded-full px-2 text-xs transition-colors"
-						>{offline ? 'Go online' : 'Go offline'}</button
 					>
+						{offline ? 'Go online' : 'Go offline'}
+					</button>
 				</div>
 				<ul class="mt-2 flex flex-col">
 					{#each recent as chat (chat.title)}

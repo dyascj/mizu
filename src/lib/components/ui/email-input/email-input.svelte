@@ -280,10 +280,11 @@
 						in:flipIn={{ order: glyph.order }}
 						out:flipOut
 						animate:glide={{ kind: glyph.kind }}
-						>{glyph.char}{#if morph.stage === 1 && index >= morph.range[0] && index < morph.range[1]}<!-- The same underline the suggestion used, left under the stretch it fixed, then faded. --><span
-								class="email-fixed bg-foreground/40 absolute inset-x-0 -bottom-[3px] h-0.5 rounded-full"
-							></span>{/if}</span
 					>
+						{glyph.char}{#if morph.stage === 1 && index >= morph.range[0] && index < morph.range[1]}<!-- The same underline the suggestion used, left under the stretch it fixed, then faded. --><span
+								class="email-fixed bg-foreground/40 absolute inset-x-0 -bottom-[3px] h-0.5 rounded-full"
+							></span>{/if}
+					</span>
 				{/each}
 			</span>
 		{/if}
@@ -327,12 +328,13 @@
 						>
 							<!-- Wraps on a phone rather than cutting off the one part that matters. -->
 							<span class="[overflow-wrap:anywhere]">
-								Did you mean <span class="text-foreground"
-									>{suggestion.slice(0, fix[0])}<span
+								Did you mean <span class="text-foreground">
+									{suggestion.slice(0, fix[0])}<span
 										class="decoration-foreground/40 font-semibold underline decoration-2 underline-offset-[3px]"
-										>{suggestion.slice(fix[0], fix[1])}</span
-									>{suggestion.slice(fix[1])}</span
-								>?
+									>
+										{suggestion.slice(fix[0], fix[1])}
+									</span>{suggestion.slice(fix[1])}
+								</span>?
 							</span>
 						</button>
 						<button

@@ -8,7 +8,7 @@
 </script>
 
 <p>
-	In the last chapter you learn <Spoiler {revealed} {onRevealedChange}
-		>the agent was the narrator</Spoiler
-	> all along.
+	In the last chapter you learn <Spoiler {revealed} {onRevealedChange}>
+		the agent was the narrator
+	</Spoiler> all along.
 </p>

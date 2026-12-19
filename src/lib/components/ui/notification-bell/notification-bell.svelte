@@ -215,8 +215,9 @@
 									></span>
 									<span class="flex min-w-0 flex-1 flex-col">
 										<span class="text-sm">
-											{#if isUnread}<span class="sr-only">Unread:&nbsp;</span
-												>{/if}{notification.title}
+											{#if isUnread}<span class="sr-only">
+													Unread:&nbsp;
+												</span>{/if}{notification.title}
 										</span>
 										{#if notification.time}
 											<span class="text-muted-foreground mt-0.5 text-xs">{notification.time}</span>

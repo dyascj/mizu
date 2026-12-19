@@ -62,7 +62,7 @@
 			>
 				<SearchIcon class="size-4 shrink-0" />
 				<span class="hidden sm:inline">Search</span>
-				<Kbd class="ml-3 hidden sm:inline-flex">⌘K</Kbd>
+				<Kbd class="ml-3 hidden sm:inline-flex" aria-hidden="true">⌘K</Kbd>
 			</button>
 			<div class="border-border divide-border flex h-9 items-center divide-x rounded-xl border">
 				<a
@@ -82,9 +82,9 @@
 					class="text-muted-foreground hover:text-foreground h-full w-auto rounded-none px-2.5 hover:bg-transparent"
 				/>
 			</div>
-			<Button href="/docs/installation" size="sm" class="ml-1 hidden md:inline-flex"
-				>Get started</Button
-			>
+			<Button href="/docs/installation" size="sm" class="ml-1 hidden md:inline-flex">
+				Get started
+			</Button>
 		</div>
 	</div>
 </header>

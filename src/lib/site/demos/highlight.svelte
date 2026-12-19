@@ -15,9 +15,11 @@
 		{#key run}
 			<p class="leading-7 text-pretty">
 				I went through the last three invoices. You are paying for eleven seats that nobody has
-				opened since March, and two tools that overlap. Dropping them would <Highlight tone="aurora"
-					>cut the monthly bill by about a third</Highlight
-				> without losing anything the team uses.
+				opened since March, and two tools that overlap. Dropping them would <Highlight
+					tone="aurora"
+				>
+					cut the monthly bill by about a third
+				</Highlight> without losing anything the team uses.
 			</p>
 		{/key}
 	</div>

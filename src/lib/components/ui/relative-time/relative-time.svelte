@@ -269,9 +269,9 @@
 			{#if parts.lead}
 				<span class="relative inline-grid">
 					{#key parts.lead}
-						<span class="col-start-1 row-start-1 whitespace-pre" in:roll out:roll={{ exit: true }}
-							>{parts.lead}</span
-						>
+						<span class="col-start-1 row-start-1 whitespace-pre" in:roll out:roll={{ exit: true }}>
+							{parts.lead}
+						</span>
 					{/key}
 				</span>
 			{/if}
@@ -284,9 +284,9 @@
 			{/each}
 			<span class="relative inline-grid">
 				{#key parts.rest}
-					<span class="col-start-1 row-start-1 whitespace-pre" in:roll out:roll={{ exit: true }}
-						>{parts.rest}</span
-					>
+					<span class="col-start-1 row-start-1 whitespace-pre" in:roll out:roll={{ exit: true }}>
+						{parts.rest}
+					</span>
 				{/key}
 			</span>
 		</span>

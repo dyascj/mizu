@@ -5,7 +5,7 @@
   "title": "File Dropzone",
   "description": "Its dashed edge marches when a file enters the window and seals solid when it is overhead.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0"
+    "@lucide/svelte@^1.94.0"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",

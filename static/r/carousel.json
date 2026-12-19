@@ -5,7 +5,7 @@
   "title": "Carousel",
   "description": "A swipeable slider with pill controls, and a focus mode where neighbors shrink and fade.",
   "dependencies": [
-    "@lucide/svelte@^1.48.0",
+    "@lucide/svelte@^1.94.0",
     "embla-carousel-svelte@^8.6.0",
     "embla-carousel@^8.6.0"
   ],

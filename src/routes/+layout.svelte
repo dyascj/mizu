@@ -42,8 +42,9 @@
 <a
 	href="#main-content"
 	class="bg-foreground text-background fixed top-3 left-4 z-50 -translate-y-24 rounded-full px-5 py-3 text-sm font-medium focus:translate-y-0"
-	>Skip to content</a
 >
+	Skip to content
+</a>
 <div class="flex min-h-dvh flex-col">
 	<SiteHeader />
 	<div class="min-w-0 flex-1">{@render children()}</div>

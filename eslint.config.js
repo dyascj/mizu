@@ -4,6 +4,7 @@ import svelte from 'eslint-plugin-svelte';
 import globals from 'globals';
 import ts from 'typescript-eslint';
 
+/** @type {import('eslint').Linter.RulesRecord} */
 const typedRules = {
 	'@typescript-eslint/no-floating-promises': 'error',
 	'@typescript-eslint/no-misused-promises': ['error', { checksVoidReturn: false }],
@@ -55,9 +56,7 @@ export default defineConfig(
 		ignores: ['**/*.svelte.ts'],
 		languageOptions: {
 			parserOptions: {
-				projectService: {
-					allowDefaultProject: ['playwright.config.ts', 'vitest.config.ts']
-				},
+				projectService: true,
 				tsconfigRootDir: import.meta.dirname
 			}
 		},

@@ -72,9 +72,9 @@
 				</ContextMenu.SubContent>
 			</ContextMenu.Sub>
 			<ContextMenu.Separator />
-			<ContextMenu.CheckboxItem bind:checked={readAloud}
-				>Read replies aloud</ContextMenu.CheckboxItem
-			>
+			<ContextMenu.CheckboxItem bind:checked={readAloud}>
+				Read replies aloud
+			</ContextMenu.CheckboxItem>
 			<ContextMenu.Separator />
 			<ContextMenu.Item variant="destructive" onSelect={() => report('Reply deleted')}>
 				<Trash2 />
@@ -86,8 +86,9 @@
 	<p class="text-muted-foreground h-5 text-center text-sm" aria-live="polite">
 		{#if done}
 			{#key done.n}
-				<span class="block" in:blurIn={{ duration: duration.base, blur: 4, y: 2 }}>{done.text}</span
-				>
+				<span class="block" in:blurIn={{ duration: duration.base, blur: 4, y: 2 }}>
+					{done.text}
+				</span>
 			{/key}
 		{/if}
 	</p>

@@ -16,9 +16,9 @@
 		href="/docs/motion"
 		class="bg-secondary/80 hover:bg-secondary text-muted-foreground hover:text-foreground animate-rise-in focus-visible:ring-ring group inline-flex items-center gap-2 rounded-full py-1 pr-3 pl-1 text-sm transition-colors duration-(--duration-fast) outline-none focus-visible:ring-2"
 	>
-		<span class="bg-foreground text-background rounded-full px-2 py-0.5 text-xs font-medium"
-			>New</span
-		>
+		<span class="bg-foreground text-background rounded-full px-2 py-0.5 text-xs font-medium">
+			New
+		</span>
 		A motion system, and a companion
 		<ArrowRight
 			class="size-3.5 transition-transform duration-(--duration-fast) group-hover:translate-x-0.5"
@@ -34,13 +34,13 @@
 		style:--index="3"
 	>
 		Build a better<br />
-		<span class="font-serif text-[1.08em] font-normal tracking-[-0.02em] whitespace-nowrap italic"
-			><TextRotate
+		<span class="font-serif text-[1.08em] font-normal tracking-[-0.02em] whitespace-nowrap italic">
+			<TextRotate
 				words={['assistant', 'workspace', 'app', 'conversation']}
 				interval={1400}
 				loop={false}
-			/>.</span
-		>
+			/>.
+		</span>
 	</h1>
 	<p
 		class="text-muted-foreground animate-blur-in stagger mx-auto mt-7 max-w-xl text-base leading-relaxed text-balance sm:text-lg"
@@ -59,8 +59,10 @@
 			onpointerenter={() => (mood = 'happy')}
 			onpointerleave={() => (mood = 'idle')}
 			onfocus={() => (mood = 'happy')}
-			onblur={() => (mood = 'idle')}>Start building <ArrowRight class="size-4" /></Button
+			onblur={() => (mood = 'idle')}
 		>
+			Start building <ArrowRight class="size-4" />
+		</Button>
 		<Button
 			href="/docs/components"
 			variant="secondary"
@@ -68,8 +70,10 @@
 			onpointerenter={() => (mood = 'thinking')}
 			onpointerleave={() => (mood = 'idle')}
 			onfocus={() => (mood = 'thinking')}
-			onblur={() => (mood = 'idle')}>Browse components</Button
+			onblur={() => (mood = 'idle')}
 		>
+			Browse components
+		</Button>
 	</div>
 	<div class="animate-rise-in stagger mt-8" style:--index="8">
 		<CopyCommand

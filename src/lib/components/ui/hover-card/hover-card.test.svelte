@@ -7,8 +7,9 @@
 		Ask
 		<HoverCard.GroupTrigger label="Ava Chen, @ava">
 			@ava
-			{#snippet card()}<span>Builds eval harnesses.</span><button type="button">Follow Ava</button
-				>{/snippet}
+			{#snippet card()}<span>Builds eval harnesses.</span><button type="button">
+					Follow Ava
+				</button>{/snippet}
 		</HoverCard.GroupTrigger>
 		or
 		<HoverCard.GroupTrigger label="Ben Ortiz, @ben">

@@ -32,9 +32,9 @@
 
 <!-- Mounted up front in each layout so screen readers hear the change. -->
 {#snippet announcement()}
-	<span class="sr-only" aria-live="polite"
-		>{failed ? 'Copy failed. Select and copy the text.' : copied ? 'Code copied' : ''}</span
-	>
+	<span class="sr-only" aria-live="polite">
+		{failed ? 'Copy failed. Select and copy the text.' : copied ? 'Code copied' : ''}
+	</span>
 {/snippet}
 
 {#if filename}
@@ -96,7 +96,8 @@
 		{#if failed}<span
 				aria-hidden="true"
 				class="text-destructive bg-popover absolute right-2 bottom-2 rounded-lg px-2 py-1 text-xs"
-				>Copy failed. Select and copy the text.</span
-			>{/if}
+			>
+				Copy failed. Select and copy the text.
+			</span>{/if}
 	</div>
 {/if}

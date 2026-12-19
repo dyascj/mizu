@@ -5,7 +5,7 @@
   "title": "Switch",
   "description": "A pill switch for an immediate on or off choice.",
   "dependencies": [
-    "bits-ui@^2.19.3"
+    "bits-ui@^2.24.2"
   ],
   "registryDependencies": [
     "https://mizu-ui.com/r/motion.json",
