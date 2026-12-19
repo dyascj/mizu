@@ -168,7 +168,7 @@ Upgrading copied components from 0.4.x means reinstalling them with the 0.5 Moti
 
 - **SvelteKit** with **Svelte 5** and TypeScript
 - **Tailwind CSS v4**
-- The `$lib` alias (SvelteKit's default). Some items also use [bits-ui](https://bits-ui.com) or [Lucide](https://lucide.dev) icons; the CLI installs whatever an item needs.
+- The `$lib` alias. SvelteKit 2 provides it. SvelteKit 3 no longer does, so add `alias: { $lib: 'src/lib' }` to the `sveltekit()` options in `vite.config`. Some items also use [bits-ui](https://bits-ui.com) or [Lucide](https://lucide.dev) icons; the CLI installs whatever an item needs.
 
 ### With the shadcn-svelte CLI
 

@@ -6,7 +6,7 @@ All notable changes to Mizu are documented here. The project follows the compati
 
 I'm cutting this patch to clear the dependency audit, which new advisories in SvelteKit, Vite, tar, and a few tooling packages had pushed back into the red, and to land the Dependabot updates that were stuck behind it. The SvelteKit fixes only exist in SvelteKit 3, so the docs site moves to SvelteKit 3 here. The newer bits-ui also exposed a right-to-left bug in Menubar, which this release fixes. Component APIs are the same as 0.6.0. The versioned registry, `/r/latest`, and compatibility install aliases now point at 0.6.1, and earlier version directories stay exactly as they were.
 
-The SvelteKit 3 move covers the docs site and tooling only. Components never import SvelteKit, and no registry item depends on it, so it changes nothing about what you install or which peer dependencies you need. Mizu isn't published to npm, so there is no package to break.
+The SvelteKit 3 move covers the docs site and tooling only. Components never import SvelteKit, and no registry item depends on it, so it changes nothing about what you install or which peer dependencies you need. Mizu isn't published to npm, so there is no package to break. One thing to know if your own app moves to SvelteKit 3: SvelteKit 3 no longer creates the `$lib` alias, and Mizu source imports from `$lib`. Add `alias: { $lib: 'src/lib' }` to the `sveltekit()` options in your `vite.config`. The registry consumer check now builds every item in a clean SvelteKit 3 app set up that way.
 
 ### Added
 
@@ -18,6 +18,7 @@ The SvelteKit 3 move covers the docs site and tooling only. Components never imp
 - Component source is reformatted by prettier-plugin-svelte 4.2, which moves text inside inline elements onto its own lines. Svelte 5 trims whitespace at the start and end of a tag, so the rendered output is the same.
 - The docs site and tooling run on SvelteKit 3.5.3, `@sveltejs/adapter-vercel` 7.0.5, Vite 8.4.4, Svelte 5.62, Vitest 5.1, Playwright 1.66, ESLint 10.17, typescript-eslint 8.76, Prettier 3.10, and svelte-check 4.8. CI moves to pnpm/action-setup 6.1.1, setup-node 7.2.0, and CodeQL 4.39.7. None of this reaches installed components.
 - Working on the Mizu repo now needs Node 22.17 or later on the 22 line, or Node 24, because that is SvelteKit 3's floor.
+- The installation guide and README explain the `$lib` alias for SvelteKit 3 apps.
 - The service worker example in the Apps and PWAs guide uses SvelteKit 3's `$app/service-worker`, `$app/env`, and `$app/manifest`, since SvelteKit 3 removed `$service-worker`.
 
 ### Deprecated

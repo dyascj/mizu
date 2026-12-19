@@ -51,6 +51,12 @@
 		<CopyCommand command="npx sv create my-app" />
 		<CopyCommand command="npx sv add tailwindcss" />
 	</div>
+	<p class="text-muted-foreground mt-3 leading-relaxed">
+		Mizu source imports from <code>$lib</code>. SvelteKit 2 provides that alias. On SvelteKit 3, add
+		<code>alias: &#123; $lib: 'src/lib' &#125;</code>
+		to the <code>sveltekit()</code> options in
+		<code>vite.config</code>.
+	</p>
 
 	<h2 class="font-display mt-10 mb-3 text-xl font-semibold">2. Add a components.json</h2>
 	<p class="text-muted-foreground mb-3 leading-relaxed">
