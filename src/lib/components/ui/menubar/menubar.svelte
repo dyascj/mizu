@@ -21,11 +21,12 @@
 		...restProps
 	}: MenubarPrimitive.RootProps = $props();
 
-	// bits-ui assumes left to right unless told, and stamps that on the menus it
-	// portals out, so the bar reads the direction it sits in.
+	// bits-ui assumes left to right unless told, and stamps that on the bar and
+	// the menus it portals out, so the bar reads the direction its parent sits in.
 	let inherited = $state<'ltr' | 'rtl'>('ltr');
 	$effect(() => {
-		if (ref) inherited = getComputedStyle(ref).direction === 'rtl' ? 'rtl' : 'ltr';
+		const parent = ref?.parentElement;
+		if (parent) inherited = getComputedStyle(parent).direction === 'rtl' ? 'rtl' : 'ltr';
 	});
 	const resolved = $derived(dir ?? inherited);
 	setContext(DIR, {

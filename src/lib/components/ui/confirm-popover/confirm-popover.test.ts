@@ -101,7 +101,7 @@ describe('ConfirmPopover', () => {
 			await fireEvent.keyDown(trigger, { key });
 			expect(trigger).toHaveAttribute('aria-expanded', 'false');
 		}
-		expect(screen.queryByRole('alertdialog')).not.toBeInTheDocument();
+		await waitFor(() => expect(screen.queryByRole('alertdialog')).not.toBeInTheDocument());
 		expect(onConfirm).toHaveBeenCalledOnce();
 	});
 
