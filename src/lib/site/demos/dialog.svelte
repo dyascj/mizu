@@ -30,9 +30,9 @@
 		<Dialog.Content class="max-w-md">
 			<Dialog.Header>
 				<Dialog.Title>Assistant settings</Dialog.Title>
-				<Dialog.Description
-					>Changes apply to every channel this assistant answers.</Dialog.Description
-				>
+				<Dialog.Description>
+					Changes apply to every channel this assistant answers.
+				</Dialog.Description>
 			</Dialog.Header>
 			<form
 				class="flex flex-col gap-5"

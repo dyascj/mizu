@@ -530,16 +530,20 @@
 						{#if count?.previous != null}
 							<span
 								class="kanban-count-out col-start-1 row-start-1 text-end leading-4"
-								style:--roll="{count.dir * -8}px">{count.previous}</span
+								style:--roll="{count.dir * -8}px"
 							>
+								{count.previous}
+							</span>
 						{/if}
 						<span
 							class={cn(
 								'col-start-1 row-start-1 text-end leading-4',
 								count?.previous != null && 'kanban-count-in'
 							)}
-							style:--roll="{(count?.dir ?? 1) * 8}px">{column.cards.length}</span
+							style:--roll="{(count?.dir ?? 1) * 8}px"
 						>
+							{column.cards.length}
+						</span>
 					{/key}
 				</span>
 			</div>

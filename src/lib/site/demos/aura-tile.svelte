@@ -16,8 +16,9 @@
 			<AuraTile seed={style} selected={selected === style} class="w-full" />
 			<span
 				class="text-muted-foreground group-hover:text-foreground min-h-8 text-center text-xs leading-snug"
-				>{style}</span
 			>
+				{style}
+			</span>
 		</button>
 	{/each}
 </div>

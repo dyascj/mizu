@@ -264,8 +264,10 @@
 					view === 'busy' ? wordShown : wordHidden,
 					downloading &&
 						'group-hover:-translate-y-0.5 group-hover:opacity-0 group-hover:blur-[4px] group-focus-visible:-translate-y-0.5 group-focus-visible:opacity-0 group-focus-visible:blur-[4px]'
-				)}>{percent}%</span
+				)}
 			>
+				{percent}%
+			</span>
 			<span
 				class={cn(
 					word,

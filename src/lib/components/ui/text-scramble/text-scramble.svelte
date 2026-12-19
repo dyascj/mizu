@@ -155,9 +155,9 @@
 
 <span {...restProps} bind:this={ref} {@attach listen} class={cn('whitespace-pre', className)}>
 	<span class="sr-only">{text}</span>
-	<span aria-hidden="true" class="scramble"
-		><span bind:this={resting}>{text}</span><span bind:this={live} hidden></span></span
-	>
+	<span aria-hidden="true" class="scramble">
+		<span bind:this={resting}>{text}</span><span bind:this={live} hidden></span>
+	</span>
 </span>
 
 <style>

@@ -405,7 +405,8 @@
 	onpointerleave={() => liven(false)}
 	onfocusin={() => liven(true)}
 	onfocusout={() => liven(false)}
-	><!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_no_static_element_interactions --><span
+>
+	<!-- svelte-ignore a11y_no_noninteractive_tabindex, a11y_no_static_element_interactions --><span
 		bind:this={textEl}
 		role={revealed ? undefined : 'button'}
 		tabindex={revealed ? -1 : 0}
@@ -420,11 +421,14 @@
 			revealed
 				? 'bg-transparent text-inherit transition-[color,background-color] delay-(--duration-instant) duration-(--duration-slow) ease-out'
 				: 'bg-muted cursor-pointer text-transparent transition-[color,background-color] duration-(--duration-fast) ease-out select-none'
-		)}><span aria-hidden={revealed ? undefined : 'true'}>{@render children()}</span></span
-	><!-- The overlay parts hang off a zero-size probe at the text's origin. --><span
+		)}
+	>
+		<span aria-hidden={revealed ? undefined : 'true'}>{@render children()}</span>
+	</span><!-- The overlay parts hang off a zero-size probe at the text's origin. --><span
 		bind:this={probe}
 		class="pointer-events-none absolute top-0 left-0 size-0"
-		><canvas
+	>
+		<canvas
 			bind:this={canvas}
 			aria-hidden="true"
 			class={cn(
@@ -450,7 +454,9 @@
 					'group-hover/spoiler:pointer-events-auto group-hover/spoiler:scale-100 group-hover/spoiler:opacity-100 group-hover/spoiler:delay-0',
 					'focus-visible:pointer-events-auto focus-visible:scale-100 focus-visible:opacity-100 focus-visible:delay-0',
 					'data-open:pointer-events-auto data-open:scale-100 data-open:opacity-100 data-open:delay-0'
-				)}><EyeOff aria-hidden="true" /></button
-			>{/if}<span class="sr-only" aria-live="polite">{announcement}</span></span
-	></span
->
+				)}
+			>
+				<EyeOff aria-hidden="true" />
+			</button>{/if}<span class="sr-only" aria-live="polite">{announcement}</span>
+	</span>
+</span>

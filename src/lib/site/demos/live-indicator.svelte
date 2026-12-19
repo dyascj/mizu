@@ -62,9 +62,9 @@
 		<!-- Both labels share a cell, so the button never changes width. -->
 		<span class="grid">
 			<span class={['col-start-1 row-start-1', reconnecting && 'invisible']}>Drop connection</span>
-			<span class={['col-start-1 row-start-1', !reconnecting && 'invisible']}
-				>Restore connection</span
-			>
+			<span class={['col-start-1 row-start-1', !reconnecting && 'invisible']}>
+				Restore connection
+			</span>
 		</span>
 	</Button>
 </div>

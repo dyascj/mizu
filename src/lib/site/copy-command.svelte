@@ -30,9 +30,9 @@
 		className
 	)}
 >
-	<span class="text-muted-foreground font-mono text-[0.8125rem] select-none" aria-hidden="true"
-		>$</span
-	>
+	<span class="text-muted-foreground font-mono text-[0.8125rem] select-none" aria-hidden="true">
+		$
+	</span>
 	<code class="min-w-0 flex-1 truncate font-mono text-[0.8125rem]">{command}</code>
 	<button
 		onclick={copy}
@@ -46,12 +46,13 @@
 		{/if}
 	</button>
 	<!-- Mounted up front so screen readers hear the change. -->
-	<span class="sr-only" aria-live="polite"
-		>{failed ? 'Copy failed. Select and copy the text.' : copied ? 'Command copied' : ''}</span
-	>
+	<span class="sr-only" aria-live="polite">
+		{failed ? 'Copy failed. Select and copy the text.' : copied ? 'Command copied' : ''}
+	</span>
 	{#if failed}<span
 			aria-hidden="true"
 			class="text-destructive bg-popover absolute right-2 bottom-2 rounded-lg px-2 py-1 text-xs"
-			>Copy failed. Select and copy the text.</span
-		>{/if}
+		>
+			Copy failed. Select and copy the text.
+		</span>{/if}
 </div>

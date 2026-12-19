@@ -69,9 +69,9 @@
 			<div class="bg-secondary flex h-18 items-center justify-between rounded-xl px-4">
 				<div class="flex flex-col">
 					<span class="text-xl leading-7 font-semibold tracking-tight tabular-nums">1,284</span>
-					<span class="text-muted-foreground text-sm leading-5 whitespace-nowrap"
-						>Runs this week</span
-					>
+					<span class="text-muted-foreground text-sm leading-5 whitespace-nowrap">
+						Runs this week
+					</span>
 				</div>
 				<div aria-hidden="true" class="flex h-8 items-end gap-1 sm:gap-1.5">
 					{#each week as value, i (i)}

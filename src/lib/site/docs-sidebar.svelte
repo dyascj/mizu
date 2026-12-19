@@ -127,9 +127,9 @@
 				>
 					<Icon class="text-muted-foreground size-4" aria-hidden="true" />
 					<span class="flex-1 text-left">{section.label}</span>
-					{#if section.count}<span class="text-muted-foreground text-xs tabular-nums"
-							>{section.count}</span
-						>{/if}
+					{#if section.count}<span class="text-muted-foreground text-xs tabular-nums">
+							{section.count}
+						</span>{/if}
 					<ChevronDown
 						class={cn(
 							'text-muted-foreground size-3.5 transition-transform duration-(--duration-fast)',
@@ -159,8 +159,9 @@
 								{group.label}
 								<span
 									class="bg-secondary text-muted-foreground rounded-md px-1.5 text-[0.6875rem] leading-4 tabular-nums"
-									>{group.links.length}</span
 								>
+									{group.links.length}
+								</span>
 							</button>
 						{/if}
 						{#if !group.label || open(key)}
@@ -202,9 +203,9 @@
 		>
 			<span class="size-1.5 rounded-full bg-[color:var(--success)]" aria-hidden="true"></span>
 			<span class="flex-1">What’s new</span>
-			<span class="text-muted-foreground font-normal tabular-nums"
-				>v{siteConfig.registryVersion}</span
-			>
+			<span class="text-muted-foreground font-normal tabular-nums">
+				v{siteConfig.registryVersion}
+			</span>
 			<ChevronRight class="text-muted-foreground size-3.5" aria-hidden="true" />
 		</a>
 	</div>

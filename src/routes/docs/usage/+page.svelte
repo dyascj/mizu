@@ -78,9 +78,9 @@
 				class={'flex flex-col gap-0.5 px-4 py-3 sm:flex-row sm:items-baseline sm:gap-4 ' +
 					(i % 2 ? 'bg-muted/40' : '')}
 			>
-				<span class="font-display text-foreground shrink-0 text-sm font-semibold sm:w-44"
-					>{name}</span
-				>
+				<span class="font-display text-foreground shrink-0 text-sm font-semibold sm:w-44">
+					{name}
+				</span>
 				<span class="text-muted-foreground text-sm">{desc}</span>
 			</div>
 		{/each}
@@ -89,9 +89,9 @@
 	<h2 class="font-display mt-10 mb-3 text-xl font-semibold">Using a component</h2>
 	<p class="text-muted-foreground mb-3 leading-relaxed">
 		Add a component with the CLI, or copy the source straight from its page. Either way the files
-		land in <code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]"
-			>src/lib/components/ui/</code
-		>
+		land in <code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">
+			src/lib/components/ui/
+		</code>
 		and belong to you. Style any part through its
 		<code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">class</code> prop. Classes
 		merge with tailwind-merge, so your overrides win without
@@ -99,8 +99,9 @@
 	</p>
 	<ul class="text-muted-foreground mb-2 ml-5 list-disc space-y-1.5 leading-relaxed">
 		<li>
-			Compose with the exported parts, like <code class="font-mono text-[0.85em]">Dialog.Root</code
-			>,
+			Compose with the exported parts, like <code class="font-mono text-[0.85em]">
+				Dialog.Root
+			</code>,
 			<code class="font-mono text-[0.85em]">Dialog.Trigger</code>, and
 			<code class="font-mono text-[0.85em]">Dialog.Content</code>.
 		</li>
@@ -111,8 +112,10 @@
 	<h2 class="font-display mt-10 mb-3 text-xl font-semibold">Composition</h2>
 	<p class="text-muted-foreground mb-3 leading-relaxed">
 		Mizu ships a few surface utilities: <code
-			class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">glass</code
+			class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]"
 		>
+			glass
+		</code>
 		for flat frosted panels that float above content, and the
 		<code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">orb-*</code> and
 		<code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">aurora-*</code> pastel washes
@@ -180,9 +183,9 @@
 				class={'flex flex-col gap-0.5 px-4 py-3 sm:flex-row sm:items-baseline sm:gap-4 ' +
 					(i % 2 ? 'bg-muted/40' : '')}
 			>
-				<span class="font-display text-foreground shrink-0 text-sm font-semibold sm:w-52"
-					>{name}</span
-				>
+				<span class="font-display text-foreground shrink-0 text-sm font-semibold sm:w-52">
+					{name}
+				</span>
 				<span class="text-muted-foreground text-sm">{desc}</span>
 			</div>
 		{/each}

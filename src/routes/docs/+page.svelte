@@ -31,16 +31,16 @@
 		<li>
 			<span class="text-foreground font-semibold">Motion.</span> Duration, easing, and spring
 			tokens, shared animations, and text and number effects. See the
-			<a href="/docs/motion" class="text-primary font-medium underline-offset-4 hover:underline"
-				>motion guide</a
-			>.
+			<a href="/docs/motion" class="text-primary font-medium underline-offset-4 hover:underline">
+				motion guide
+			</a>.
 		</li>
 		<li>
 			<span class="text-foreground font-semibold">Apps.</span> A tab bar, install prompt, offline
 			status, and safe-area utilities for mobile web apps and PWAs. See
-			<a href="/docs/apps" class="text-primary font-medium underline-offset-4 hover:underline"
-				>Apps and PWAs</a
-			>.
+			<a href="/docs/apps" class="text-primary font-medium underline-offset-4 hover:underline">
+				Apps and PWAs
+			</a>.
 		</li>
 		<li>
 			<span class="text-foreground font-semibold">The essentials.</span> Forms, overlays, menus, navigation,
@@ -66,9 +66,11 @@
 			components wrap
 			<a
 				href="https://bits-ui.com"
-				class="text-primary font-medium underline-offset-4 hover:underline">bits-ui</a
-			> primitives for established keyboard and screen-reader behavior. Supply meaningful labels and test
-			the completed flow in your app.
+				class="text-primary font-medium underline-offset-4 hover:underline"
+			>
+				bits-ui
+			</a> primitives for established keyboard and screen-reader behavior. Supply meaningful labels and
+			test the completed flow in your app.
 		</li>
 		<li>
 			<span class="text-foreground font-semibold">Yours to own.</span> Components are copied into your

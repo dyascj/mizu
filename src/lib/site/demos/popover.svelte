@@ -6,8 +6,9 @@
 </script>
 
 <Popover.Root>
-	<Popover.Trigger class={buttonVariants({ variant: 'secondary' })}>Layout settings</Popover.Trigger
-	>
+	<Popover.Trigger class={buttonVariants({ variant: 'secondary' })}>
+		Layout settings
+	</Popover.Trigger>
 	<Popover.Content class="w-72">
 		<div class="flex flex-col gap-3">
 			<div class="flex flex-col gap-1">

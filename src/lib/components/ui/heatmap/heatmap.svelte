@@ -232,9 +232,9 @@
 			<div style:width="{weeks * PITCH - (PITCH - CELL)}px">
 				<div aria-hidden="true" class="relative h-5">
 					{#each months as m (m.col)}
-						<span class="absolute top-0 leading-none" style:inset-inline-start="{m.col * PITCH}px"
-							>{m.name}</span
-						>
+						<span class="absolute top-0 leading-none" style:inset-inline-start="{m.col * PITCH}px">
+							{m.name}
+						</span>
 					{/each}
 				</div>
 
@@ -315,8 +315,9 @@
 		>
 			<span
 				class="bg-popover text-popover-foreground block rounded-full px-2.5 py-1 text-xs font-medium whitespace-nowrap shadow-lg"
-				>{tipLabel}</span
 			>
+				{tipLabel}
+			</span>
 		</div>
 	</div>
 

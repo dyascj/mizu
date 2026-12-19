@@ -34,16 +34,17 @@
 					{@const [first, ...rest] = part.text.split(' ')}
 					<!-- A zero-width anchor, kept on the line of the claim's first word,
 					     so the label sits in the gap above it without moving a word. -->
-					<span class="bg-primary-foreground/15 rounded-sm"
-						><span class="whitespace-nowrap"
-							><span class="relative inline-block size-0"
-								><span
+					<span class="bg-primary-foreground/15 rounded-sm">
+						<span class="whitespace-nowrap">
+							<span class="relative inline-block size-0">
+								<span
 									class="absolute start-0 bottom-[1.05rem] font-mono text-[10px] leading-none whitespace-nowrap opacity-70"
-									>{sources[part.source - 1]}</span
-								></span
-							>{first}</span
-						>{' ' + rest.join(' ')}</span
-					>
+								>
+									{sources[part.source - 1]}
+								</span>
+							</span>{first}
+						</span>{' ' + rest.join(' ')}
+					</span>
 				{:else}
 					{part.text}
 				{/if}

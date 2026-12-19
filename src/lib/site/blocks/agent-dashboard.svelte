@@ -53,8 +53,10 @@
 						...agents,
 						{ name: `Agent ${agents.length + 1}`, task: 'Ready for a task', state: 'idle' }
 					];
-				}}>New agent</Button
+				}}
 			>
+				New agent
+			</Button>
 		</Card.Footer>
 	</Card.Root>
 
@@ -81,9 +83,9 @@
 				<div class="flex min-w-24 flex-1 flex-col gap-3">
 					<div class="flex flex-col gap-1.5">
 						<div class="flex justify-between text-xs">
-							<span class="text-muted-foreground">Tasks done</span><span class="tabular-nums"
-								>84%</span
-							>
+							<span class="text-muted-foreground">Tasks done</span><span class="tabular-nums">
+								84%
+							</span>
 						</div>
 						<Progress value={84} aria-label="Tasks done" />
 					</div>
@@ -103,8 +105,10 @@
 						onclick={() => {
 							reminder = true;
 							nudgeVisible = false;
-						}}>Remind me</Button
+						}}
 					>
+						Remind me
+					</Button>
 				{/snippet}
 			</Nudge>
 		{/if}

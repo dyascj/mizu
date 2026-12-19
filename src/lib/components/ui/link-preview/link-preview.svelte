@@ -213,8 +213,12 @@
 			event.preventDefault();
 			hide();
 		}
-	}}>{@render children()}</a
-><span id="{uid}-card" class="sr-only">{[title, source].filter(Boolean).join(', ')}</span><Portal>
+	}}
+>
+	{@render children()}
+</a><span id="{uid}-card" class="sr-only">
+	{[title, source].filter(Boolean).join(', ')}
+</span><Portal>
 	<!-- The portal stays mounted and the card comes and goes inside it: removing
 	     the portal itself would unmount its contents at once and skip the exit. -->
 	{#if open}

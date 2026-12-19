@@ -113,30 +113,36 @@
 								class="border-border grid gap-2 border-b px-5 py-4 last:border-0 sm:grid-cols-[minmax(0,1fr)_minmax(0,2fr)_minmax(0,1fr)] sm:gap-4 sm:py-3"
 							>
 								<span role="cell" class="min-w-0">
-									<code class="text-foreground font-mono font-medium [overflow-wrap:anywhere]"
-										>{p.name}</code
-									>{#if !p.optional}<span
+									<code class="text-foreground font-mono font-medium [overflow-wrap:anywhere]">
+										{p.name}
+									</code>{#if !p.optional}<span
 											class="ml-1 text-[color:var(--destructive)]"
-											title="Required">*</span
-										>{/if}
+											title="Required"
+										>
+											*
+										</span>{/if}
 									{#if p.bindable}<span
 											class="bg-secondary text-muted-foreground ml-1.5 rounded px-1.5 py-0.5 font-mono text-xs"
-											title="Two-way bindable with bind:">bind</span
-										>{/if}
+											title="Two-way bindable with bind:"
+										>
+											bind
+										</span>{/if}
 								</span>
 								<span role="cell" class="flex min-w-0 items-baseline gap-3">
 									<span class="text-muted-foreground w-14 shrink-0 sm:hidden">Type</span>
 									<code
 										class="bg-secondary/70 text-foreground min-w-0 rounded-md px-1.5 py-0.5 font-mono text-[0.8125rem] [overflow-wrap:anywhere]"
-										>{p.type || '·'}</code
 									>
+										{p.type || '·'}
+									</code>
 								</span>
 								<span role="cell" class="flex min-w-0 items-baseline gap-3">
 									<span class="text-muted-foreground w-14 shrink-0 sm:hidden">Default</span>
 									{#if p.default}<code
 											class="bg-secondary/70 text-foreground min-w-0 rounded-md px-1.5 py-0.5 font-mono text-[0.8125rem] [overflow-wrap:anywhere]"
-											>{p.default}</code
-										>{:else}<span class="text-muted-foreground">–</span>{/if}
+										>
+											{p.default}
+										</code>{:else}<span class="text-muted-foreground">–</span>{/if}
 								</span>
 							</div>
 						{/each}
@@ -145,9 +151,11 @@
 				{#if part.extendsTypes.length}
 					<p class="text-muted-foreground mt-2 text-sm">
 						Also accepts {#each part.extendsTypes as t, i (t)}<code
-								class="text-foreground font-mono break-all">{t}</code
-							>{i < part.extendsTypes.length - 1 ? ', ' : ''}{/each} props (e.g. native attributes pass
-						straight through).
+								class="text-foreground font-mono break-all"
+							>
+								{t}
+							</code>{i < part.extendsTypes.length - 1 ? ', ' : ''}{/each} props (e.g. native attributes
+						pass straight through).
 					</p>
 				{/if}
 			{/each}

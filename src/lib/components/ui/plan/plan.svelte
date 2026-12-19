@@ -43,10 +43,11 @@
 				</span>
 			{/if}
 			<span class="min-w-0">
-				<span class={cn('block break-words', step.state === 'active' && 'plan-shimmer font-medium')}
-					>{#if step.state === 'done'}<span class="sr-only">Done:&nbsp;</span
-						>{/if}{step.label}</span
+				<span
+					class={cn('block break-words', step.state === 'active' && 'plan-shimmer font-medium')}
 				>
+					{#if step.state === 'done'}<span class="sr-only">Done:&nbsp;</span>{/if}{step.label}
+				</span>
 				{#if step.detail}
 					<span class="text-muted-foreground block text-xs break-words">{step.detail}</span>
 				{/if}

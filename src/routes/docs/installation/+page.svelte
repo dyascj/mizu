@@ -55,34 +55,41 @@
 	<h2 class="font-display mt-10 mb-3 text-xl font-semibold">2. Add a components.json</h2>
 	<p class="text-muted-foreground mb-3 leading-relaxed">
 		This tells the CLI where to place files. Create <code
-			class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">components.json</code
+			class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]"
 		>
+			components.json
+		</code>
 		at the project root:
 	</p>
 	<CodeBlock code={componentsJson} />
 	<p class="text-muted-foreground mt-3 mb-3 leading-relaxed">
-		Or run <code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]"
-			>npx shadcn-svelte@latest init</code
-		> to generate one interactively (pick any base color, you'll replace its theme next).
+		Or run <code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">
+			npx shadcn-svelte@latest init
+		</code> to generate one interactively (pick any base color, you'll replace its theme next).
 	</p>
 
 	<h2 class="font-display mt-10 mb-3 text-xl font-semibold">3. Add the theme</h2>
 	<p class="text-muted-foreground mb-3 leading-relaxed">
 		Paste the Mizu theme into your <code
-			class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">src/app.css</code
-		>, right after <code class="font-mono text-[0.85em]">@import 'tailwindcss';</code>. It is one
-		portable file (copy it from
+			class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]"
+		>
+			src/app.css
+		</code>, right after <code class="font-mono text-[0.85em]">@import 'tailwindcss';</code>. It is
+		one portable file (copy it from
 		<a
 			href="https://github.com/dyascj/mizu/blob/main/src/app.css"
 			target="_blank"
 			rel="noreferrer"
 			class="font-medium text-[color:var(--primary)] underline-offset-4 hover:underline"
-			>the repo's <code class="font-mono text-[0.85em]">src/app.css</code></a
-		>, or grab the token block from the
+		>
+			the repo's <code class="font-mono text-[0.85em]">src/app.css</code>
+		</a>, or grab the token block from the
 		<a
 			href="/docs/theming"
-			class="font-medium text-[color:var(--primary)] underline-offset-4 hover:underline">Theming</a
-		> page). It defines the palette, surface utilities, pastel auras, elevation, and fonts.
+			class="font-medium text-[color:var(--primary)] underline-offset-4 hover:underline"
+		>
+			Theming
+		</a> page). It defines the palette, surface utilities, pastel auras, elevation, and fonts.
 	</p>
 
 	<h2 class="font-display mt-10 mb-3 text-xl font-semibold">4. Add components</h2>
@@ -99,17 +106,17 @@
 		The commands above pin Mizu v{siteConfig.registryVersion}, so the source and dependency ranges
 		stay reproducible. Use the explicit latest channel only when you intend to update and have
 		reviewed the
-		<a href="/docs/compatibility" class="text-primary font-medium hover:underline"
-			>compatibility policy and changelog</a
-		>.
+		<a href="/docs/compatibility" class="text-primary font-medium hover:underline">
+			compatibility policy and changelog
+		</a>.
 	</p>
 	<CopyCommand command={addLatest} />
 
 	<p class="text-muted-foreground mt-6 text-sm">
 		Prefer not to use the CLI? Every component page has its full source ready to copy straight into
-		<code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]"
-			>src/lib/components/ui/</code
-		>
+		<code class="bg-muted rounded px-1.5 py-0.5 font-mono text-[0.85em]">
+			src/lib/components/ui/
+		</code>
 		(you'll also want <code class="font-mono text-[0.85em]">src/lib/utils.ts</code> and the theme).
 	</p>
 

@@ -10,8 +10,8 @@
 	</ContextMenu.Trigger>
 	<ContextMenu.Content>
 		<ContextMenu.Item onSelect={() => onPick('Copy')}>Copy text</ContextMenu.Item>
-		<ContextMenu.Item variant="destructive" onSelect={() => onPick('Delete')}
-			>Delete</ContextMenu.Item
-		>
+		<ContextMenu.Item variant="destructive" onSelect={() => onPick('Delete')}>
+			Delete
+		</ContextMenu.Item>
 	</ContextMenu.Content>
 </ContextMenu.Root>

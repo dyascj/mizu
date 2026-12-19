@@ -242,15 +242,16 @@
 					</p>
 					<p class="text-muted-foreground mt-1 text-sm">
 						{#if focused}
-							<span class="text-foreground text-2xl font-semibold tracking-tight tabular-nums"
-								>{show(amount(focused.value))}</span
-							>
+							<span class="text-foreground text-2xl font-semibold tracking-tight tabular-nums">
+								{show(amount(focused.value))}
+							</span>
 						{:else}
 							<span
 								{@attach counting}
 								class="text-foreground text-2xl font-semibold tracking-tight tabular-nums"
-								>{show(clamped - normalizedMin)}</span
 							>
+								{show(clamped - normalizedMin)}
+							</span>
 							of {show(range)} used
 						{/if}
 					</p>
@@ -337,9 +338,9 @@
 						<span aria-hidden="true" class={cn('size-2 shrink-0 rounded-full', toneOf(segment, i))}
 						></span>
 						<span class="text-foreground min-w-0 flex-1 truncate">{segment.label}</span>
-						<span class="text-muted-foreground shrink-0 whitespace-nowrap tabular-nums"
-							>{show(amount(segment.value))}</span
-						>
+						<span class="text-muted-foreground shrink-0 whitespace-nowrap tabular-nums">
+							{show(amount(segment.value))}
+						</span>
 					</button>
 				</li>
 			{/each}

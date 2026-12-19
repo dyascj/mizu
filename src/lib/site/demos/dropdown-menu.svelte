@@ -67,9 +67,9 @@
 	<p class="text-muted-foreground h-5 text-sm" aria-live="polite">
 		{#if picked}
 			{#key picked.n}
-				<span class="block" in:blurIn={{ duration: duration.base, blur: 4, y: 2 }}
-					>{picked.text}</span
-				>
+				<span class="block" in:blurIn={{ duration: duration.base, blur: 4, y: 2 }}>
+					{picked.text}
+				</span>
 			{/key}
 		{/if}
 	</p>

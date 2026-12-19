@@ -9,8 +9,8 @@
 	</ChatBubble>
 	<p class="px-1 leading-7 text-pretty">
 		In the last act you learn the narrator is <Spoiler>the missing sister</Spoiler>, writing from
-		the island the whole time. The final chapter reveals the lighthouse keeper <Spoiler
-			>was never real</Spoiler
-		>, which quietly recolors everything before it. Tap a hidden line when you are ready.
+		the island the whole time. The final chapter reveals the lighthouse keeper <Spoiler>
+			was never real
+		</Spoiler>, which quietly recolors everything before it. Tap a hidden line when you are ready.
 	</p>
 </div>

@@ -57,8 +57,9 @@
 				<a
 					href="/docs/motion"
 					class="hover:text-foreground text-foreground/80 mt-7 inline-flex items-center gap-2 text-sm font-medium transition-colors"
-					>Read the motion guide <ArrowRight class="size-4" /></a
 				>
+					Read the motion guide <ArrowRight class="size-4" />
+				</a>
 			</div>
 			<div class="grid grid-cols-1 gap-3 sm:grid-cols-3" {@attach reveal({ children: true })}>
 				{#each curves as curve (curve.token)}

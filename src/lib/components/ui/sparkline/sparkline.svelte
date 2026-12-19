@@ -129,9 +129,9 @@
 			</div>
 			{#if data.length > 1}
 				<p class="text-muted-foreground text-sm">
-					<span class="text-foreground font-medium tabular-nums"
-						>{delta > 0 ? '+' : delta < 0 ? '\u2212' : ''}{format(Math.abs(delta))}</span
-					>
+					<span class="text-foreground font-medium tabular-nums">
+						{delta > 0 ? '+' : delta < 0 ? '\u2212' : ''}{format(Math.abs(delta))}
+					</span>
 					vs {data[0].label}
 				</p>
 			{/if}

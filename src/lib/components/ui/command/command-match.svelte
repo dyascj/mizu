@@ -56,7 +56,8 @@
 <span
 	class={cn('min-w-0 flex-1 truncate', parts && 'text-muted-foreground', className)}
 	{...restProps}
-	>{#if parts}{#each parts as part, i (i)}{#if part.hit}<span class="text-foreground"
-					>{part.text}</span
-				>{:else}{part.text}{/if}{/each}{:else}{text}{/if}</span
 >
+	{#if parts}{#each parts as part, i (i)}{#if part.hit}<span class="text-foreground">
+					{part.text}
+				</span>{:else}{part.text}{/if}{/each}{:else}{text}{/if}
+</span>

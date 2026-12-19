@@ -116,8 +116,10 @@
 								data-mood={item}
 								aria-pressed={mood === item}
 								onclick={() => (mood = item)}
-								class={chip}>{item}</button
+								class={chip}
 							>
+								{item}
+							</button>
 						{/each}
 					</div>
 				</div>
@@ -159,9 +161,9 @@
 				<div
 					class="bg-card flex w-full max-w-xs items-center gap-2 rounded-full py-1.5 pr-1.5 pl-4 shadow-xs"
 				>
-					<code class="text-muted-foreground min-w-0 flex-1 truncate text-sm"
-						>sk-live-7f3a9c21e84b4d06</code
-					>
+					<code class="text-muted-foreground min-w-0 flex-1 truncate text-sm">
+						sk-live-7f3a9c21e84b4d06
+					</code>
 					<CopyButton value="sk-live-7f3a9c21e84b4d06" label="Copy key" />
 				</div>
 			</PlaygroundCard>
@@ -192,8 +194,10 @@
 								data-voice={item}
 								aria-pressed={voice === item}
 								onclick={() => (voice = item)}
-								class={chip}>{item}</button
+								class={chip}
 							>
+								{item}
+							</button>
 						{/each}
 					</div>
 				</div>
@@ -239,15 +243,15 @@
 					{#if deleted}
 						<div class="animate-fade-in flex items-center justify-between gap-2">
 							<p class="text-muted-foreground text-sm">Conversation deleted</p>
-							<Button variant="ghost" size="sm" data-restore onclick={() => (deleted = false)}
-								>Undo</Button
-							>
+							<Button variant="ghost" size="sm" data-restore onclick={() => (deleted = false)}>
+								Undo
+							</Button>
 						</div>
 					{:else}
 						<div data-hold>
-							<HoldButton size="sm" onConfirm={() => setTimeout(() => (deleted = true), 900)}
-								>Hold to delete</HoldButton
-							>
+							<HoldButton size="sm" onConfirm={() => setTimeout(() => (deleted = true), 900)}>
+								Hold to delete
+							</HoldButton>
 						</div>
 					{/if}
 				</div>
@@ -276,8 +280,9 @@
 						class="mt-4"
 						data-run
 						onclick={() => (tokens += 400 + Math.round(Math.random() * 2400))}
-						><Sparkles class="size-3.5" /> Run a prompt</Button
 					>
+						<Sparkles class="size-3.5" /> Run a prompt
+					</Button>
 				</div>
 			</PlaygroundCard>
 
@@ -353,8 +358,9 @@
 						class="w-fit"
 						data-tool
 						onclick={() => (toolState = toolState === 'running' ? 'done' : 'running')}
-						>{toolState === 'running' ? 'Finish' : 'Run again'}</Button
 					>
+						{toolState === 'running' ? 'Finish' : 'Run again'}
+					</Button>
 				</div>
 			</PlaygroundCard>
 		</div>

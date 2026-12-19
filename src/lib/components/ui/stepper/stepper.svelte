@@ -320,9 +320,9 @@
 					)}
 				>
 					{step.label}
-				</span><span class="sr-only"
-					>{completed ? ', completed' : upcoming ? ', not started' : ''}</span
-				>
+				</span><span class="sr-only">
+					{completed ? ', completed' : upcoming ? ', not started' : ''}
+				</span>
 				{#if step.description}
 					<span class="text-muted-foreground mt-0.5 block text-xs">{step.description}</span>
 				{/if}

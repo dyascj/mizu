@@ -5,7 +5,7 @@
 </script>
 
 <p>
-	The assistant found three duplicate seats and <Highlight {tone} {onDrawn}
-		>cut the monthly bill by a third</Highlight
-	>.
+	The assistant found three duplicate seats and <Highlight {tone} {onDrawn}>
+		cut the monthly bill by a third
+	</Highlight>.
 </p>

@@ -170,9 +170,9 @@
 				{/if}
 			</span>
 			<span class="text-foreground min-w-0 flex-1 truncate text-sm">
-				<span class="sr-only">{`${ordinal(row.rank)}, `}</span>{row.name}<span class="sr-only"
-					>{`, ${number.format(row.score)} ${unit}`}</span
-				>
+				<span class="sr-only">{`${ordinal(row.rank)}, `}</span>{row.name}<span class="sr-only">
+					{`, ${number.format(row.score)} ${unit}`}
+				</span>
 			</span>
 			<!-- Scales in on a spring and falls away faster on a plain curve. -->
 			<span

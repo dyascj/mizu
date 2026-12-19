@@ -275,8 +275,10 @@
 					class="inline-block"
 					data-letter={letter.id}
 					animate:flip={glide}
-					in:letterIn={{ order: letter.order }}>{letter.ch}</span
+					in:letterIn={{ order: letter.order }}
 				>
+					{letter.ch}
+				</span>
 			{/each}
 		</span>
 		<span bind:this={layer} class="pointer-events-none absolute top-0 left-0" aria-hidden="true">
@@ -285,8 +287,10 @@
 					class="absolute top-0 inline-block"
 					style:left="{ghost.left}px"
 					in:letterOut
-					onintroend={() => (ghosts = ghosts.filter((other) => other !== ghost))}>{ghost.ch}</span
+					onintroend={() => (ghosts = ghosts.filter((other) => other !== ghost))}
 				>
+					{ghost.ch}
+				</span>
 			{/each}
 		</span>
 	{:else}

@@ -17,11 +17,11 @@
 </script>
 
 <SegmentedControl.Root bind:value {onValueChange} {disabled} aria-label="Response mode">
-	<SegmentedControl.Item value="fast"
-		><span id="fast-label">{fastLabel}</span></SegmentedControl.Item
-	>
+	<SegmentedControl.Item value="fast">
+		<span id="fast-label">{fastLabel}</span>
+	</SegmentedControl.Item>
 	<SegmentedControl.Item value="balanced">Balanced</SegmentedControl.Item>
-	<SegmentedControl.Item value="thorough" disabled={thoroughDisabled}
-		>Thorough</SegmentedControl.Item
-	>
+	<SegmentedControl.Item value="thorough" disabled={thoroughDisabled}>
+		Thorough
+	</SegmentedControl.Item>
 </SegmentedControl.Root>

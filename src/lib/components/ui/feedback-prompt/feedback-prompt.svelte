@@ -176,9 +176,9 @@
 		<div data-content class="flex h-12 max-w-full min-w-0 items-center" in:enter out:leave>
 			{#if step === 'ask'}
 				<div class="flex min-w-0 items-center gap-1 ps-5 pe-1.5">
-					<span class="text-foreground me-2 line-clamp-2 min-w-0 text-sm leading-tight"
-						>{question}</span
-					>
+					<span class="text-foreground me-2 line-clamp-2 min-w-0 text-sm leading-tight">
+						{question}
+					</span>
 					<button
 						bind:this={yesButton}
 						type="button"
@@ -278,8 +278,9 @@
 			{/if}
 		</div>
 	{/key}
-	<span class="sr-only" aria-live="polite">{step === 'done' ? 'Thanks for your feedback' : ''}</span
-	>
+	<span class="sr-only" aria-live="polite">
+		{step === 'done' ? 'Thanks for your feedback' : ''}
+	</span>
 </div>
 
 <style>

@@ -36,14 +36,18 @@
 		<Button
 			class="w-full"
 			disabled={value.length < 6}
-			onclick={() => (notice = 'Preview complete. No code was verified.')}>Verify</Button
+			onclick={() => (notice = 'Preview complete. No code was verified.')}
 		>
+			Verify
+		</Button>
 		<Button
 			variant="ghost"
 			size="sm"
 			class="text-muted-foreground w-full"
-			onclick={() => (notice = 'Preview only. No email was sent.')}>Resend code</Button
+			onclick={() => (notice = 'Preview only. No email was sent.')}
 		>
+			Resend code
+		</Button>
 	</div>
 	<p role="status" class="text-muted-foreground text-xs">
 		{notice || 'Preview only. Enter any six digits.'}

@@ -211,11 +211,13 @@
 					class="stroke-primary"
 				/>
 			</svg>
-			<span aria-hidden="true" class="relative text-xs font-medium tracking-tight tabular-nums"
-				><span {@attach holdPercent}>{Math.round(progressAtStart() * 100)}</span><span
-					class="text-muted-foreground text-[0.625rem]">%</span
-				></span
-			>
+			<span aria-hidden="true" class="relative text-xs font-medium tracking-tight tabular-nums">
+				<span {@attach holdPercent}>{Math.round(progressAtStart() * 100)}</span><span
+					class="text-muted-foreground text-[0.625rem]"
+				>
+					%
+				</span>
+			</span>
 		</div>
 	</header>
 

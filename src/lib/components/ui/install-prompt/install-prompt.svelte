@@ -188,9 +188,9 @@
 				class="bg-secondary text-muted-foreground mt-4 rounded-2xl px-3.5 py-3 text-sm leading-snug"
 			>
 				Tap
-				<span class="text-foreground font-medium whitespace-nowrap"
-					><Share class="mx-0.5 inline size-4 -translate-y-px" aria-hidden="true" /> Share</span
-				>, then
+				<span class="text-foreground font-medium whitespace-nowrap">
+					<Share class="mx-0.5 inline size-4 -translate-y-px" aria-hidden="true" /> Share
+				</span>, then
 				<span class="text-foreground font-medium whitespace-nowrap">Add to Home Screen</span>.
 			</p>
 		{/if}

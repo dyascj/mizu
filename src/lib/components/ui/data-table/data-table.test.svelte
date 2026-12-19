@@ -75,8 +75,10 @@
 			onclick={() => {
 				runs = runs.filter((run) => !selected.includes(run.id));
 				table.resetRowSelection();
-			}}>Delete</DataTableBulkAction
+			}}
 		>
+			Delete
+		</DataTableBulkAction>
 		<DataTableBulkAction doneLabel="Exported" onclick={onExport}>Export</DataTableBulkAction>
 	</DataTableBulkBar>
 </div>

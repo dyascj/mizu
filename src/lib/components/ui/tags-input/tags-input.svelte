@@ -291,8 +291,10 @@
 					class={cn(
 						'text-primary-foreground relative min-w-0 text-base break-all sm:text-sm',
 						forming && 'chip-ink'
-					)}>{tag}</span
+					)}
 				>
+					{tag}
+				</span>
 				<button
 					type="button"
 					{disabled}

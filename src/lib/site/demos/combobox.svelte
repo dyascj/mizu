@@ -30,11 +30,11 @@
 	{#if at < 0}
 		{text}
 	{:else}
-		<span class="text-muted-foreground"
-			>{text.slice(0, at)}<mark class="text-foreground bg-transparent"
-				>{text.slice(at, at + needle.length)}</mark
-			>{text.slice(at + needle.length)}</span
-		>
+		<span class="text-muted-foreground">
+			{text.slice(0, at)}<mark class="text-foreground bg-transparent">
+				{text.slice(at, at + needle.length)}
+			</mark>{text.slice(at + needle.length)}
+		</span>
 	{/if}
 {/snippet}
 

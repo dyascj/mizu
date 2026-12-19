@@ -44,8 +44,10 @@
 				onpointerenter={() => (mood = 'happy')}
 				onpointerleave={() => (mood = 'idle')}
 				onfocus={() => (mood = 'happy')}
-				onblur={() => (mood = 'idle')}>Get started <ArrowRight class="size-4" /></Button
+				onblur={() => (mood = 'idle')}
 			>
+				Get started <ArrowRight class="size-4" />
+			</Button>
 			<Button href="/blocks" variant="secondary" size="lg">See complete screens</Button>
 		</div>
 	</div>

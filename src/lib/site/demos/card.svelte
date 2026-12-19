@@ -20,8 +20,8 @@
 			</ol>{/if}
 	</Card.Content>
 	<Card.Footer>
-		<Button class="w-full" aria-expanded={expanded} onclick={() => (expanded = !expanded)}
-			>{expanded ? 'Hide agenda' : 'View agenda'}</Button
-		>
+		<Button class="w-full" aria-expanded={expanded} onclick={() => (expanded = !expanded)}>
+			{expanded ? 'Hide agenda' : 'View agenda'}
+		</Button>
 	</Card.Footer>
 </Card.Root>

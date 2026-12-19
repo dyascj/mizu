@@ -146,8 +146,10 @@
 			'disabled:cursor-default disabled:hover:bg-transparent',
 			editing && 'invisible',
 			empty && !editing && 'text-muted-foreground'
-		)}>{editing ? `${draft} ` : empty ? placeholder : value}</button
+		)}
 	>
+		{editing ? `${draft} ` : empty ? placeholder : value}
+	</button>
 
 	{#if editing}
 		{#if multiline}

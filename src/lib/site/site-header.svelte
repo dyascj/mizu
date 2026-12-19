@@ -82,9 +82,9 @@
 					class="text-muted-foreground hover:text-foreground h-full w-auto rounded-none px-2.5 hover:bg-transparent"
 				/>
 			</div>
-			<Button href="/docs/installation" size="sm" class="ml-1 hidden md:inline-flex"
-				>Get started</Button
-			>
+			<Button href="/docs/installation" size="sm" class="ml-1 hidden md:inline-flex">
+				Get started
+			</Button>
 		</div>
 	</div>
 </header>

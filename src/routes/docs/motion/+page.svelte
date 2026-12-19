@@ -239,8 +239,10 @@
 	<p class="text-muted-foreground mb-4 leading-relaxed">
 		Install the <a
 			class="text-foreground underline underline-offset-4"
-			href="/docs/components/motion">Motion</a
+			href="/docs/components/motion"
 		>
+			Motion
+		</a>
 		item for transitions, scroll reveals, pointer effects, a velocity-preserving
 		<code>SpringValue</code>, and JavaScript copies of every token.
 	</p>
